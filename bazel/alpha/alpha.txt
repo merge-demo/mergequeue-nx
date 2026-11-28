@@ -15545,7 +15545,7 @@ alcotate
 anoxemic
 annulli
 alectoromorphae
-antimony
+antimony 1
 adrenomedullary
 adventuresomeness
 antimonial
