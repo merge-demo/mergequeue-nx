@@ -21447,7 +21447,7 @@ concocter
 counteraddress
 concoctions 1
 cornerpiece
-conspectuity
+conspectuity 1
 calcination
 carotic
 cloaking
