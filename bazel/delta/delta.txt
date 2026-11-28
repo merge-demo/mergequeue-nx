@@ -12093,7 +12093,7 @@ drepanaspis
 disentombment
 disclaimers 1
 deplaceable
-disentrail
+disentrail 1
 disentrainment
 disentrance
 devilism 1
