@@ -1035,7 +1035,7 @@ blennorrhea
 billons 1
 busway
 bustiest
-boyaus
+boyaus 1
 basanite
 bersil
 boroughmaster
