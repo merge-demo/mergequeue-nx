@@ -30692,7 +30692,7 @@ class
 colorer 1
 cudgel
 communalizing
-comparability
+comparability 1
 cudgeled
 cudgeler
 calymene
