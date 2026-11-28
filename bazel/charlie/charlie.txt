@@ -5270,7 +5270,7 @@ chromomeric
 cassegrainian
 casseroling
 carinule
-cataleptic
+cataleptic 1
 conduced 1
 cuculine 1
 cantar
