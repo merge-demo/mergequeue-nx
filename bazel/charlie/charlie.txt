@@ -11592,7 +11592,7 @@ cholecystostomy
 cholecystotomy
 choledochal
 culpability 1
-choledochoduodenostomy
+choledochoduodenostomy 1
 colpeurysis
 conformate
 collectorship
