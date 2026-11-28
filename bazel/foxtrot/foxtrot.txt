@@ -8416,7 +8416,7 @@ fullerboard
 folksy 1
 formalesque
 foistiness
-flatfootedly
+flatfootedly 1
 freshmanic
 formulize
 fierier
