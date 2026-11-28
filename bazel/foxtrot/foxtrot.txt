@@ -5038,7 +5038,7 @@ fungoidal
 forepaw 1
 ferries 1
 fizz
-forekeel
+forekeel 1
 faithbreaker
 faconne
 fulmarus
