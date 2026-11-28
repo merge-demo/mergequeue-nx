@@ -449,7 +449,7 @@ apothems
 anonychia
 abiotic
 argentometer
-authorities
+authorities 1
 angiotomy
 aggrandizing
 ascot
