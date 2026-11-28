@@ -15569,7 +15569,7 @@ deflocculent
 donsky
 donum
 donzel 1
-discovering
+discovering 1
 doubt
 divelled
 diathermize
