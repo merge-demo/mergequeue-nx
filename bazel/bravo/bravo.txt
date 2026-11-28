@@ -13694,7 +13694,7 @@ barwin
 bullcart
 bindery 1
 besmottered 1
-bushes
+bushes 1
 boskages
 basibranchiate 1
 bourder
