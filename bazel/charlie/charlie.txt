@@ -13180,7 +13180,7 @@ cycl
 chromometer
 cyclades
 clavichordist 1
-cyclamen
+cyclamen 1
 campshot
 cyclamens
 cyclamine
