@@ -1672,7 +1672,7 @@ consuetitude 1
 conferees
 caloreceptor
 cochairs
-calorescence
+calorescence 1
 calory
 clearly
 catalytical
