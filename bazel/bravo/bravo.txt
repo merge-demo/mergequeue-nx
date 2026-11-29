@@ -17518,7 +17518,7 @@ burbot
 bleak
 beata 1
 bromopicrin
-bidenticulate
+bidenticulate 1
 bathukolpic
 bhang
 biograph
