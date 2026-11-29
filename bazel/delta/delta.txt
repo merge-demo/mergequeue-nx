@@ -11494,7 +11494,7 @@ deads
 discolorment
 discolouring
 discolourization 1
-discourt
+discourt 1
 discombobulate
 disuniform
 denominator
