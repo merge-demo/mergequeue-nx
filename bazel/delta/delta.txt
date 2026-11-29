@@ -14660,7 +14660,7 @@ diagnose
 djagoong
 disemboguement
 djave
-doubtfully 1
+doubtfully 2
 drill
 djebels
 djehad
