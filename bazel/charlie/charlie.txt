@@ -22404,7 +22404,7 @@ conification 1
 coniform
 cacana
 corruptible
-costliness
+costliness 1
 conyger 1
 colobin
 canterbury
