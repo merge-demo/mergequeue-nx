@@ -16427,7 +16427,7 @@ cloacitis
 crispature 1
 chervil
 corsned
-conjecturer
+conjecturer 1
 cloaklet
 culbert
 cowichan
