@@ -641,7 +641,7 @@ gonapophysis
 gush
 gonangial
 gabionage
-guruships 1
+guruships 2
 gerodontia
 gasometry
 gestatorial
