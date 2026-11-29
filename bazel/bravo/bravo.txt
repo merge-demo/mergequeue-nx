@@ -12273,7 +12273,7 @@ bowfront 1
 biquartz
 brogans
 biflected
-boltrope
+boltrope 1
 begrave
 bonellia
 barbarea
