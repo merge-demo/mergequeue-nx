@@ -2162,7 +2162,7 @@ decapodal
 dawn 1
 draggletailedly
 del 1
-ditheistic
+ditheistic 1
 dehydration
 drowsing
 dinguses
