@@ -2884,7 +2884,7 @@ frisettes 1
 fantasize
 fogies
 formicarium 1
-frabjously
+frabjously 1
 formats
 frouncing
 foaled
