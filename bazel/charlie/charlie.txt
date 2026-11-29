@@ -2500,7 +2500,7 @@ candidated
 candidates
 candidatures
 candide
-chausse
+chausse 1
 churls
 candidiasis
 candidness
