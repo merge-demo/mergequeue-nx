@@ -3519,7 +3519,7 @@ grosbeak
 gerontology 1
 greatening
 gelignite
-gnomical
+gnomical 1
 guyots
 gramercies
 gluier
