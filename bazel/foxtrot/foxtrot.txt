@@ -1049,7 +1049,7 @@ focalization 1
 flopper
 felspathose
 foined
-floricomous
+floricomous 1
 forensal
 fringillidae
 foraging
