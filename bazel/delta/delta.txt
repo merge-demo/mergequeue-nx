@@ -3371,7 +3371,7 @@ dagos
 deturn
 dictative 1
 defis
-deflagrable
+deflagrable 1
 desophistication
 dialling
 decolor
