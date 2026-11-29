@@ -2848,7 +2848,7 @@ decryption
 dasyus 1
 decrowning
 dustier
-decubital
+decubital 1
 dezincked
 daur
 desiring
