@@ -4170,7 +4170,7 @@ forthrights
 firebox 2
 flocculation
 farkleberries 1
-fellowcraft
+fellowcraft 1
 floerkea
 fibrils
 faintness
