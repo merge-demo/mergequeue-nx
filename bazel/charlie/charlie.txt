@@ -14230,7 +14230,7 @@ clubhouse
 camelopardidae
 circumgestation
 circumgyrate
-circumgyratory
+circumgyratory 1
 camisado
 counterstruggle 1
 circumincession
