@@ -6055,7 +6055,7 @@ expromissor
 endosarcs 1
 expire
 ere
-epiglottises
+epiglottises 1
 enkindles
 edginess
 epiphytotic
