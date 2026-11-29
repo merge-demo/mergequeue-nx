@@ -5618,7 +5618,7 @@ epicene
 engendrure 1
 edenization
 ethiopia
-euthanatize
+euthanatize 1
 evibrate
 enhedge
 enfolders
