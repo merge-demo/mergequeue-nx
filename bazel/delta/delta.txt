@@ -425,7 +425,7 @@ dithered
 dorsoanterior
 drinker
 dairywomen
-daunder
+daunder 1
 descanting
 dayrooms
 deities
