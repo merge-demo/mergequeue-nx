@@ -10428,7 +10428,7 @@ bastion
 boghole
 boobialla
 bimuscular
-bugseed 1
+bugseed 2
 boyards
 barytostrontianite 1
 blaoner
