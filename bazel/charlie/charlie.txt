@@ -27692,7 +27692,7 @@ cowiest 1
 carnage
 cowing
 carcinosarcomata
-cowinner
+cowinner 1
 cowish
 copsole
 circumdate
