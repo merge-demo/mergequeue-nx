@@ -9339,7 +9339,7 @@ angry 1
 adiposis
 alphabetised
 alphabetiser
-amanda
+amanda 1
 alphabetized
 alphabetizer
 auditioned
