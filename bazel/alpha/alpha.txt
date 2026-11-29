@@ -8450,7 +8450,7 @@ adulatory
 apotheosizing 1
 aristolochiaceae
 amebous
-alkalise
+alkalise 1
 alkalised
 affrayed
 alkaliser
