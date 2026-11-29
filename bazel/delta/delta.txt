@@ -16400,7 +16400,7 @@ defibrillative
 dihydric 1
 drolled
 defyingly
-define
+define 1
 diplacanthidae 1
 dulc
 drawcansir
