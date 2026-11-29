@@ -9490,7 +9490,7 @@ frauleins
 formaliter
 fissiparousness
 flatbottom 1
-forbreak
+forbreak 1
 floatman 1
 florets
 fibdom
