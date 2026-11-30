@@ -12146,7 +12146,7 @@ diffide
 dynamoelectrical
 defuzing
 disexcommunicate 1
-detrition
+detrition 1
 decalin
 duckiest
 deprecation
