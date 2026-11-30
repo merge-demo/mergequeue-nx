@@ -4031,7 +4031,7 @@ forefaces
 feute
 funerally
 fallible 1
-feudatorial 1
+feudatorial 2
 foredawn
 fissural
 frettiest
