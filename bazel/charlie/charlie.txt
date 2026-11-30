@@ -23677,7 +23677,7 @@ cabezons
 classwise
 colliquament 1
 contradiction
-coruscative
+coruscative 1
 contradictional
 contradictious
 cairene
