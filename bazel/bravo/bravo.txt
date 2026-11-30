@@ -11625,7 +11625,7 @@ bryologist
 bosket
 boatage 1
 bacterioscopical
-barspoon
+barspoon 1
 boatbuilding
 boathook
 boathouse
