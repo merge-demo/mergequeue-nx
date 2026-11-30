@@ -15152,7 +15152,7 @@ bullionless
 bram 1
 biddulphiaceae
 bryanism
-briar
+briar 1
 barsom
 bahuvrihis 1
 brawlys
