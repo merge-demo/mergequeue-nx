@@ -10771,7 +10771,7 @@ fervent 1
 fatalism
 feretrum
 fashious
-fascisticize 1
+fascisticize 2
 finials 1
 fulgentness
 fanaticize
