@@ -984,7 +984,7 @@ boat 1
 bayamos
 brownier
 brigand
-bayano
+bayano 1
 birlie
 bewitch 1
 bourdon
