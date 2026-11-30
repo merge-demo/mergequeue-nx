@@ -11688,7 +11688,7 @@ electrocautery
 epididymectomy
 emundation
 exaggeratingly 1
-exoascus
+exoascus 1
 extralinguistically
 expends
 erythrogenic 1
