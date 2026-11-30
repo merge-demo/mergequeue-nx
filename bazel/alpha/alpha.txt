@@ -22424,7 +22424,7 @@ astromancer
 astromantic 1
 astromeda
 axion
-apophyges
+apophyges 1
 anthropomorphize
 aliments
 astrometeorology
