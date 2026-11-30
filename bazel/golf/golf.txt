@@ -10502,7 +10502,7 @@ gynecic
 garbardine
 germigene
 guauaenok 1
-gnome
+gnome 1
 graveman
 gonocytes
 genuineness 1
