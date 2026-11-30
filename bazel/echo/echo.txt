@@ -1512,7 +1512,7 @@ entocondylar 1
 experimentarian
 estantion
 empyesis
-efts
+efts 1
 egad
 elderlies
 encyclopediac
