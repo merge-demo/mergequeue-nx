@@ -7115,7 +7115,7 @@ birdsong
 boldnesses
 basso 1
 bespotting
-bespouse
+bespouse 1
 booties
 backstick
 backsets
