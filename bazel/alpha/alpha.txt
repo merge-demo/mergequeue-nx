@@ -2033,7 +2033,7 @@ achagua 1
 amoret
 apsychical
 apocope
-achalasia
+achalasia 1
 anolis
 apperceptively
 adstringe
