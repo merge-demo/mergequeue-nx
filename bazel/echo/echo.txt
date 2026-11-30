@@ -902,7 +902,7 @@ exercises 1
 extensivity
 eschewing
 expeditionary
-enures
+enures 1
 emperies
 extrastate
 electrostrictive
