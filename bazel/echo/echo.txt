@@ -7867,7 +7867,7 @@ epigrammatically 1
 epigamic 1
 ecca
 ephod
-enterolith
+enterolith 1
 elbowed
 elbower
 epigrammatizing
