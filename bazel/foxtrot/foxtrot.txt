@@ -8654,7 +8654,7 @@ frictionproof 1
 faintest
 footing
 forspoke
-fellatory
+fellatory 1
 flaunt
 flawed
 fillebeg
