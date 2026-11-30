@@ -4986,7 +4986,7 @@ anisogametic
 aeronomics
 anthropopathia
 armrest
-amphisbaenid
+amphisbaenid 1
 argentate 1
 auriculate
 admissibleness
