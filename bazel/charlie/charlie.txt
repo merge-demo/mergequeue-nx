@@ -28339,7 +28339,7 @@ craver
 cothurnal
 cannoli
 campholytic
-carboxy
+carboxy 1
 cerography 1
 counterdraft
 christenhead
