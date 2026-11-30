@@ -5898,7 +5898,7 @@ disembargoed
 deodars
 diablene
 duffy
-duplicity 1
+duplicity 2
 deprehend
 disprofit
 damsel
