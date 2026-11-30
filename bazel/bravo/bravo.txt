@@ -13226,7 +13226,7 @@ buzzers
 breatheableness
 bosonic 1
 binocle
-bosporanic
+bosporanic 1
 bosque
 brushfires
 bosques 1
