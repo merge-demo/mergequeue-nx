@@ -919,7 +919,7 @@ galt
 gametophoric
 gorbet 1
 gated 1
-gnashes
+gnashes 1
 glycaemia
 grumousness
 glucosemia
