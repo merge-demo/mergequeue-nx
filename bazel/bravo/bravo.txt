@@ -11261,7 +11261,7 @@ boomiest 1
 boaters 1
 braver
 bullshits
-basketries
+basketries 1
 blowguns
 butling
 blatchang
