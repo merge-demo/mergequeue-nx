@@ -239,7 +239,7 @@ frostbound
 fritterer
 facultize
 fulgur 1
-finify
+finify 1
 fetials
 fopship
 fannel
