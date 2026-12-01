@@ -8673,7 +8673,7 @@ freelance 1
 funariaceous
 flexuous
 fistuliform
-floured
+floured 1
 ferroprint
 forth
 freesia
