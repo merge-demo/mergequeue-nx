@@ -2158,7 +2158,7 @@ disassemble 1
 downfall
 dicecup 1
 decalcomanias
-decapodal
+decapodal 1
 dawn 1
 draggletailedly
 del 1
