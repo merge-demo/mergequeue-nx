@@ -2651,7 +2651,7 @@ cangan 1
 charterist
 cruelhearted
 clumsiness
-cangy
+cangy 1
 crankdisk
 cangia
 constitutively
