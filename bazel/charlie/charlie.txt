@@ -18897,7 +18897,7 @@ collaborates
 collaborating
 celibataire
 collaborationists 1
-collaborative
+collaborative 1
 collaboratively
 clomping
 clothworker
