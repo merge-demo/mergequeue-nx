@@ -12652,7 +12652,7 @@ exogamies
 ephete
 enuretic
 empyemas 1
-emissarium
+emissarium 1
 exogen
 exercent
 earldom
