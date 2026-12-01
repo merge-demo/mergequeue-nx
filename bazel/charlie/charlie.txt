@@ -7583,7 +7583,7 @@ cerebral
 cerebralism
 coneighboring
 cerebrals 1
-cardiopericarditis
+cardiopericarditis 1
 cerebrated
 cosmopolite
 cycloparaffin
