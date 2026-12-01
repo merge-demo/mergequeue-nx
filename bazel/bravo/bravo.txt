@@ -5228,7 +5228,7 @@ boarcite
 barbules 1
 basification 2
 breadboards
-barkeeps
+barkeeps 1
 begar
 bodingly
 basaltic
