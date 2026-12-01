@@ -19479,7 +19479,7 @@ arlene
 argle
 astir 1
 abjure
-arglebargle
+arglebargle 1
 arglebargled
 allie
 arglebargling
