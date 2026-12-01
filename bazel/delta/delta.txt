@@ -9558,7 +9558,7 @@ duellos
 diglots
 desmatippus
 disenchantment
-diglottist 1
+diglottist 2
 duumvir
 diallists
 demasculinised
