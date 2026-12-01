@@ -24526,7 +24526,7 @@ chromatodysopia 1
 cope
 cappers
 capillus
-coetaneously
+coetaneously 1
 copehan
 copeia
 copelata
