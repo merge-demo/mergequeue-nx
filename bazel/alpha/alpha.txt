@@ -10847,7 +10847,7 @@ ammoniated
 ammoniating 1
 antioxygenator
 ammoniation
-ammonic
+ammonic 1
 ammonical 1
 alienness
 ascendible
