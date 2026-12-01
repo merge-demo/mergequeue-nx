@@ -12816,7 +12816,7 @@ androgyn
 asseize
 angiopressure
 acquaintance
-angiorrhaphy 1
+angiorrhaphy 2
 angiorrhea
 armorwise
 ammocoetid
