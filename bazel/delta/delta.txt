@@ -6547,7 +6547,7 @@ described
 dolous
 divorce
 disaffectionate
-descries
+descries 1
 dagbamba
 dodgers
 descript
