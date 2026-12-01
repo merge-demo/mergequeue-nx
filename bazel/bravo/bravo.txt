@@ -13061,7 +13061,7 @@ buddhic
 bored
 borsches 1
 boehmenist
-boreen
+boreen 1
 burdash
 boreiad
 bannister
