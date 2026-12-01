@@ -1369,7 +1369,7 @@ garments
 gerodermia 1
 gauss
 ginners
-garglers
+garglers 1
 graplins
 glamorizer
 glyoxylic 1
