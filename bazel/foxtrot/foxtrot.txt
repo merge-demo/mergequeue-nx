@@ -792,7 +792,7 @@ fatality
 froster 1
 forensicality
 flipe
-flea
+flea 1
 floosy
 fustanelle
 fantasticalness
