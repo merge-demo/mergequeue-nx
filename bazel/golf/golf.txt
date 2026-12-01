@@ -9312,7 +9312,7 @@ gigmaness 1
 geosyncline
 gnathalgia
 guignol
-glopnen
+glopnen 1
 gerland
 groins
 grolieresque
