@@ -1141,7 +1141,7 @@ gallnut
 galyac
 groupment
 gunpowder 1
-genion
+genion 1
 granddam
 gypsologist
 gander
