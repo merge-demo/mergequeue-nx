@@ -12895,7 +12895,7 @@ expansionism
 englyn 1
 esotropic
 expansionist
-expansionistic
+expansionistic 1
 enserf
 eructs
 erupturient
