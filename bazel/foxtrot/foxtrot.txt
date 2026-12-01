@@ -4742,7 +4742,7 @@ fife 1
 foresey 1
 forerank
 faldfee
-forthink
+forthink 1
 fablemongering 1
 forestry
 flo
