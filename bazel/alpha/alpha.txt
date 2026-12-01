@@ -13626,7 +13626,7 @@ acrity 1
 adrenaline
 adinole
 aulostomus
-adat
+adat 1
 arthroempyesis
 anatomist
 addressee
