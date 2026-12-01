@@ -1276,7 +1276,7 @@ atelocardia
 acetocinnamene
 acatalepsy
 acatalepsia 1
-acataleptic
+acataleptic 1
 autocorrelate
 autosomally
 advectitious
