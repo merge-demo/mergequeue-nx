@@ -4398,7 +4398,7 @@ electroamalgamation
 enarthrodia
 engagers 1
 excretes 3
-embryons
+embryons 1
 evacuates
 enations
 euripos 1
