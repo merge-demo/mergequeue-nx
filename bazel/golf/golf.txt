@@ -9143,7 +9143,7 @@ goading
 gratings 1
 gareh
 galvanometric
-gaffers
+gaffers 1
 grammaticalness
 gazeful
 grusinian
