@@ -19336,7 +19336,7 @@ arest
 aretaics
 arete
 automatist
-alkaliferous
+alkaliferous 1
 abluent
 arethusas 1
 alk
