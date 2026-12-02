@@ -9617,7 +9617,7 @@ assument
 amygdaliform
 abominates 1
 arachnoid
-anaglyptography
+anaglyptography 1
 atonalist
 abridges
 aluminate
