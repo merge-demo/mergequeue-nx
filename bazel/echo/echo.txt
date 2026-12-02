@@ -13466,7 +13466,7 @@ elizabethanize
 expurgate
 equivocate
 ethionine 1
-equivocated
+equivocated 1
 embraceorr
 enallachrome
 eyeservice
