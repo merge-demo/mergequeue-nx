@@ -13535,7 +13535,7 @@ conundrum
 compliance
 contours 1
 cyma
-companionable
+companionable 1
 cymae
 cymagraph
 cimaise
