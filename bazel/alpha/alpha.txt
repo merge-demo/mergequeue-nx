@@ -12245,7 +12245,7 @@ auriculae
 avars
 altingiaceae 1
 anchormen
-asthmatically
+asthmatically 1
 anchoveta
 anchusa 1
 aphroditous 1
