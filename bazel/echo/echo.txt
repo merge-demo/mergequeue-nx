@@ -10041,7 +10041,7 @@ eternish
 elod 1
 editresses
 energetical
-epitaphial
+epitaphial 1
 esculetin
 evolutions
 emergent
