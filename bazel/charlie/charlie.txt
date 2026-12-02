@@ -13206,7 +13206,7 @@ crookbilled
 cannonproof
 caryota
 cyclic
-cyclical
+cyclical 1
 cyclizing
 cyclically
 cyclicalness
