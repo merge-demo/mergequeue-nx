@@ -12285,7 +12285,7 @@ exemplificator
 egypt
 exemplified
 extradites 1
-ellagitannin
+ellagitannin 1
 epibolic
 exsequatur
 exempted
