@@ -9447,7 +9447,7 @@ drunkelew
 doomfulness
 delaw 1
 demode
-doppelganger
+doppelganger 1
 davidsonite
 dozener
 digeneous
