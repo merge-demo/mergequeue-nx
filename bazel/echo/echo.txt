@@ -13134,7 +13134,7 @@ extradicted
 equipendent 1
 exfodiate
 enunciators
-eternality
+eternality 1
 episioplasty
 experimenter
 embellishing
