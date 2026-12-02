@@ -1756,7 +1756,7 @@ deathtime
 diverticular
 dhotis
 diphenan 1
-dividend
+dividend 1
 diphyllobothrium
 deathtrap
 devocalization
