@@ -10252,7 +10252,7 @@ counterimitate
 campanulated 1
 columboid
 clitoritis
-chicanery
+chicanery 1
 chicaneries
 chicaners
 convallarin
