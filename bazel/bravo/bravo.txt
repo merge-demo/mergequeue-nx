@@ -1814,7 +1814,7 @@ bandaged
 bandaging
 berylloid
 bowlin
-bushranging 1
+bushranging 2
 bandala
 buggery
 bandanaed
