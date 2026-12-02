@@ -15782,7 +15782,7 @@ agura
 andradite
 aegirine
 antipestilently
-ablauts
+ablauts 1
 agonistical
 anvilled
 aviolite
