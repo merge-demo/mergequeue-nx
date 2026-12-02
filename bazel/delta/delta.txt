@@ -12147,7 +12147,7 @@ dynamoelectrical
 defuzing
 disexcommunicate 1
 detrition
-decalin
+decalin 1
 duckiest
 deprecation
 dreggy
