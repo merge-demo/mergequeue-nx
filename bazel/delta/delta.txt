@@ -17371,7 +17371,7 @@ deallocation
 delactation
 deviants 1
 diduced
-dropmeal
+dropmeal 1
 declined
 dipleurula
 droppers
