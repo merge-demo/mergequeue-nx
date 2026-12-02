@@ -16385,7 +16385,7 @@ drunkery
 downwardly
 devourment
 delocalized
-dispellable 1
+dispellable 2
 dogtrotted
 downgrowth
 deducive
