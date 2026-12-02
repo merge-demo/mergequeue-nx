@@ -18236,7 +18236,7 @@ analogistic
 ar
 ara
 arabesks 1
-anguish
+anguish 1
 arabesquely
 alleluja
 aptyalia
