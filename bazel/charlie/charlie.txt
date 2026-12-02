@@ -14385,7 +14385,7 @@ contrapletal
 circumvolution
 curdler
 circumvolve 1
-circumvolved
+circumvolved 1
 circumzenithal
 circus
 circusy
