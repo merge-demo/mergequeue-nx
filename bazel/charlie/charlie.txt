@@ -13332,7 +13332,7 @@ cyclopia
 coccomyces 1
 cyclopic
 consolement
-curvated
+curvated 1
 cycloplegic
 cyclopteridae
 centerwise
