@@ -14397,7 +14397,7 @@ acolyte
 anthotaxis
 andries
 analgetic
-assortatively
+assortatively 1
 anisocycle
 abnegate 1
 apselaphesis
