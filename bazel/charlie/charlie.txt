@@ -5635,7 +5635,7 @@ catamiting
 cordaitean
 catamount
 catapasm
-caducity
+caducity 1
 comprizable
 cataphyll
 correlativism
