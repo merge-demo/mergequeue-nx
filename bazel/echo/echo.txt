@@ -4326,7 +4326,7 @@ empowering
 extraterritoriality 1
 enterable
 endothelioid
-entrenches
+entrenches 1
 esture
 elytroclasia 1
 expulsive
