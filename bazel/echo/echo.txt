@@ -5961,7 +5961,7 @@ endolemma
 exudence 1
 erethismic
 ettled
-eczema
+eczema 1
 enhypostatize
 encrinoidea
 encoffin
