@@ -3218,7 +3218,7 @@ flavourer 1
 flotages
 fringiness
 foods
-fogman
+fogman 1
 feloness
 fluework
 floorshift
