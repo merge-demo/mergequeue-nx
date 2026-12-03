@@ -3066,7 +3066,7 @@ cyclopterous
 canvasing
 causata 1
 canvasser
-canzona
+canzona 1
 crickety
 canzones
 canzonet
