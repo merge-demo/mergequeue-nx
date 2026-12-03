@@ -7832,7 +7832,7 @@ ebulliency
 eccentrate
 enterography
 epiglottitis
-exsiccator 1
+exsiccator 2
 elegiambic
 epicarps
 empyocele
