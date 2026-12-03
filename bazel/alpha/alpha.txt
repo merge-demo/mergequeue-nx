@@ -5727,7 +5727,7 @@ agamogenetically
 ached 1
 agamogony
 arteriorrhaphy
-ardentness
+ardentness 1
 ashine
 appealers
 altica
