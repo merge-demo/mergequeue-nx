@@ -9384,7 +9384,7 @@ flaxseed
 franklins 1
 flector
 frenchmen
-faffy
+faffy 1
 footgears
 firkins
 flatways
