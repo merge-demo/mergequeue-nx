@@ -17025,7 +17025,7 @@ cnidocil
 cobbed
 coexplosion
 cupmate
-cortisone 1
+cortisone 2
 cnidopod
 conoids
 confoundable
