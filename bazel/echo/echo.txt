@@ -9591,7 +9591,7 @@ enterohemorrhage
 esophagalgia 1
 esophagean
 esophago
-esophagogastroscopy 1
+esophagogastroscopy 2
 entrike
 esophagometer
 emotionalized
