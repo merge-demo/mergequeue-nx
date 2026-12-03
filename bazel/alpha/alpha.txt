@@ -19822,7 +19822,7 @@ assaulted
 apodemata
 aspires
 anmia
-autumnal
+autumnal 1
 acanthite
 arseniopleite
 anthropogeographic 1
