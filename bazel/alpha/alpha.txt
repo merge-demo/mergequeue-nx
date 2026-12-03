@@ -790,7 +790,7 @@ afternote
 argles 1
 abridging
 anourous
-abris
+abris 1
 abristle
 alabandine
 abroach
