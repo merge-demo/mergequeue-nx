@@ -14801,7 +14801,7 @@ desmectasia
 dennet
 docks 1
 demonologist
-docmac
+docmac 1
 docoglossan
 disulphoxid
 detests
