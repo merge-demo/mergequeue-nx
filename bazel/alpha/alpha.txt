@@ -18399,7 +18399,7 @@ advises
 actinism 1
 almonds
 arase
-amylosis
+amylosis 1
 accessability
 affile
 arati
