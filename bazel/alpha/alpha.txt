@@ -6267,7 +6267,7 @@ analogion
 agouara
 acetoacetic
 amarth
-autarkic
+autarkic 1
 antioptimist
 anachronically
 agoutis
