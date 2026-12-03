@@ -4035,7 +4035,7 @@ feudatorial 1
 foredawn
 fissural
 frettiest
-feudalise
+feudalise 1
 fingram
 fossilisable
 finical
