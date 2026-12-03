@@ -1346,7 +1346,7 @@ daunted
 dhobies
 daunters
 decertified 1
-daffy
+daffy 1
 dipentine
 demissive
 diploid
