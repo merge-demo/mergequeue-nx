@@ -12848,7 +12848,7 @@ enumerations
 evangelistship
 efecks 1
 exoticist
-eudipleural
+eudipleural 1
 encircled
 exoterically
 erythremomelalgia
