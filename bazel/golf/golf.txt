@@ -8657,7 +8657,7 @@ garlopa
 galvaniser
 grossulaceous
 gigartinales 1
-gummic
+gummic 1
 gonocalycine
 gliders
 growthless
