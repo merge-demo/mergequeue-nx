@@ -3699,7 +3699,7 @@ daunting
 dictamnus
 degust
 dasnt 1
-degusted
+degusted 1
 dregginess
 dewlaps
 dehache
