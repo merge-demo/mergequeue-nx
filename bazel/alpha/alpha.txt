@@ -15467,7 +15467,7 @@ anapestic
 antimension
 archisperm 1
 antimere
-antimerina
+antimerina 1
 antimerism
 antimesia
 archetypically
