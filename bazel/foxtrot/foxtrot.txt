@@ -10714,7 +10714,7 @@ fanciness
 foreyear
 follyer
 fructified
-fascistize 1
+fascistize 2
 filagree
 fringelike
 faenus
