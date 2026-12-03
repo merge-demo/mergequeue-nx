@@ -8148,7 +8148,7 @@ flectionless
 foregate
 forthwith
 fretless
-ferberite 1
+ferberite 2
 fructuosity
 fossilology
 foretrace
