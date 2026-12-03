@@ -2948,7 +2948,7 @@ geocoronium
 genecological
 gyniatry
 goldurnedest 1
-grazable 1
+grazable 2
 gulph
 gosh
 gastroscopic
