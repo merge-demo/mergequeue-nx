@@ -4817,7 +4817,7 @@ fasciolaria
 fancifulness 1
 flinching
 floatiest
-fullwords
+fullwords 1
 faena
 fellowshipping
 falsen
