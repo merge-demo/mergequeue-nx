@@ -14008,7 +14008,7 @@ alameda 1
 anteact
 acajou 1
 achloropsia
-anteater
+anteater 1
 astrologian
 achronychous
 antebaptismal
