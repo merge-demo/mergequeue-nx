@@ -1254,7 +1254,7 @@ grassman 1
 garbill
 guyline
 goosebone 1
-ganomalite
+ganomalite 1
 garbler
 gradings
 greasers
