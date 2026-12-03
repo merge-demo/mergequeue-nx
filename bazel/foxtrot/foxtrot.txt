@@ -2872,7 +2872,7 @@ foozle 1
 flouter
 flatlets
 forestair
-fibrillose
+fibrillose 1
 faeries
 forepreparation
 ferlies 1
