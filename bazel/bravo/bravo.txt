@@ -2480,7 +2480,7 @@ bandelet
 barfish
 bargainable
 buckraming 1
-billbugs
+billbugs 1
 bucchero
 bargaining
 beechwoods
