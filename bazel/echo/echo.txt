@@ -10047,7 +10047,7 @@ evolutions
 emergent
 encastered
 egrets 1
-ethambutol 1
+ethambutol 2
 ethmovomerine
 exitial
 entamoebiasis 1
