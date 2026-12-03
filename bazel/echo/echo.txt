@@ -11723,7 +11723,7 @@ exaltment 1
 essayism
 epinard
 expunge
-enclasped
+enclasped 1
 epicrises
 examen
 elementals
