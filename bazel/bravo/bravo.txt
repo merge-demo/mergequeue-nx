@@ -13910,7 +13910,7 @@ brushoffs
 bowstring 1
 burial
 bacteriotropic
-binoculate
+binoculate 1
 birdlike
 bowstrung
 behavior
