@@ -10856,7 +10856,7 @@ claviharp
 chipmunks 1
 chrysochrous
 chipolata
-coleopteroid
+coleopteroid 1
 cordwain
 chippendale
 chemiatrist
