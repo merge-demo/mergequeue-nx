@@ -6508,7 +6508,7 @@ guddling
 genetic 1
 glaikitness 1
 gariba
-galvanocautery
+galvanocautery 1
 golly
 glucolipine
 gamete
