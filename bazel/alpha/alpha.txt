@@ -18385,7 +18385,7 @@ adversant
 awaiter
 anticensoriously
 autoecious 1
-araponga
+araponga 1
 anthurium
 araracanga
 anaclinal
