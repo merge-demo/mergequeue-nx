@@ -9717,7 +9717,7 @@ cheilostomatous 1
 censer
 cheyneys
 cankeredly
-cimex
+cimex 1
 chromotype 1
 cheiranthus
 cheirogaleus
