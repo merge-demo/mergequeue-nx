@@ -3243,7 +3243,7 @@ forefend
 flunkies
 falern
 forewarnings
-flinthearted 1
+flinthearted 2
 flameholder
 fictioner
 furbisher
