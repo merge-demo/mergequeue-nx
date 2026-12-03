@@ -8700,7 +8700,7 @@ greedless
 grecism
 guttled
 gawkier
-guttling 1
+guttling 2
 germiniparous
 greekize
 gleave
