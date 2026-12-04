@@ -4187,7 +4187,7 @@ depopulations
 decylenic
 delocalised
 delocalize 1
-dermoreaction
+dermoreaction 1
 decrustation
 dretch
 dextrorotatary
