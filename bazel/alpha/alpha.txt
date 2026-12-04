@@ -11044,7 +11044,7 @@ acroblast
 assais
 amorphus
 amort
-amortizable
+amortizable 1
 algic
 assibilation 1
 abnormalcy
