@@ -11391,7 +11391,7 @@ chloroplatinous
 chloroprene
 creature
 chloroquine
-coronas 1
+coronas 2
 camagon
 cyclamates
 cloudlessly
