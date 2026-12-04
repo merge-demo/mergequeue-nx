@@ -3820,7 +3820,7 @@ frizzliest 1
 frocklike
 frijolillo
 filigreeing
-flanconnade
+flanconnade 1
 forestall
 foxer
 filmstrips
