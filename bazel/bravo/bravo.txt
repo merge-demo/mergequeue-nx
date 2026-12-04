@@ -279,7 +279,7 @@ belar
 back 1
 brachiocubital 1
 backache
-burrknot
+burrknot 1
 bocardo
 backadation
 brumbies
