@@ -1775,7 +1775,7 @@ guberla
 gynopara 2
 geminately
 glycolipin
-gomerils
+gomerils 1
 germinance
 goodless
 golliwogs
