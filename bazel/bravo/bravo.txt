@@ -2296,7 +2296,7 @@ beanball
 backrest 1
 bromidic
 botryomyces
-betokened
+betokened 1
 budgerygah
 bebite
 backyards
