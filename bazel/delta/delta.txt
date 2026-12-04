@@ -15949,7 +15949,7 @@ dotes 1
 dispreads
 disbudded
 decadist
-doth
+doth 1
 disorganize
 dipterist
 deglutination
