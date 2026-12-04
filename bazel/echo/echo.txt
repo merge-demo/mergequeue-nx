@@ -10115,7 +10115,7 @@ earthlike
 extrusible
 endorses
 ethereally 1
-entwined
+entwined 1
 emprosthotonos
 etherealness
 escherichia
