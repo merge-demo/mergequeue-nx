@@ -11124,7 +11124,7 @@ bloodies
 bloodiness
 blooding 1
 balanic 1
-bolography
+bolography 1
 blunker
 blandness
 brawniest
