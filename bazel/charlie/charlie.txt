@@ -20543,7 +20543,7 @@ compellingly
 curblike
 cosines
 checks
-compendency
+compendency 1
 compendia
 correlativity
 celtophobe 1
