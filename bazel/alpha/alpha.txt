@@ -17059,7 +17059,7 @@ amourette
 arthrobranchia
 ammoniac 1
 anthroponomical
-armband
+armband 1
 aeolicism
 aerophotography
 agranulocyte
