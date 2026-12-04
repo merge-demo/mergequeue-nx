@@ -18156,7 +18156,7 @@ autolytic
 aquarius
 astint 1
 anacusia
-adequately
+adequately 1
 aquascope
 alltud
 ashberry
