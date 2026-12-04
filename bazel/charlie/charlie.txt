@@ -15641,7 +15641,7 @@ claus 1
 catholically
 clausal
 clause
-clauses
+clauses 1
 coattends
 craniotympanic
 cartilaginification
