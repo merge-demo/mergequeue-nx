@@ -6330,7 +6330,7 @@ ejusd
 enrolls
 eumycetes 1
 equijacent 1
-embowed
+embowed 1
 enrut
 euclidean
 ens
