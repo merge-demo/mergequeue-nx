@@ -13803,7 +13803,7 @@ baseplate 1
 bemuffle
 brachychronic
 bramblebush
-blabberer
+blabberer 1
 butters
 biocides
 bywoner
