@@ -10526,7 +10526,7 @@ faciend 1
 freq
 forstand
 frowsily 1
-footslogging
+footslogging 1
 famishment
 frictionless
 francisca
