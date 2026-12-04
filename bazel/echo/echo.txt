@@ -12945,7 +12945,7 @@ egotistical
 emblematized
 electrolysation 1
 enhaunt
-eulogiae
+eulogiae 1
 expectancy
 endotherm
 epistemophilia 1
