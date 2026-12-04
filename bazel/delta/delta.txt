@@ -2667,7 +2667,7 @@ dasylirion 1
 doorkeeper
 decompiler 1
 decomposable
-diceman
+diceman 1
 deviceful
 decomposer
 debrief
