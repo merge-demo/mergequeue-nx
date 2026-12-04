@@ -1898,7 +1898,7 @@ burlesquely 1
 backhoes
 bandoleers
 bivalent
-birny
+birny 1
 bandolerismo
 buckayros
 bandoleros
