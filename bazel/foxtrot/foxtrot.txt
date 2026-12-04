@@ -11012,7 +11012,7 @@ fabliaux
 fusuma 1
 farmery
 fumet 1
-forcipate
+forcipate 1
 falafel
 fumets 1
 fumiest
