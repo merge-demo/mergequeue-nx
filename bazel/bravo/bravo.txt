@@ -9786,7 +9786,7 @@ bisulfate
 biblioklept
 bromatology
 bocca 1
-bitable
+bitable 1
 bidialectal
 bytalks
 bitanhol
