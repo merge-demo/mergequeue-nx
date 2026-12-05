@@ -5510,7 +5510,7 @@ gerridae 1
 gloomingly
 garnishment
 gadaria
-gastroparietal
+gastroparietal 1
 gazingly
 garring
 gloams
