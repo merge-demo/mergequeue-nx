@@ -12776,7 +12776,7 @@ bookstall
 baudekin
 bookstand
 blemisher
-bookstores 1
+bookstores 2
 biforked
 bigaroon
 bucolic
