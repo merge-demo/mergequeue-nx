@@ -1696,7 +1696,7 @@ gunrunning
 girting
 guadagnini 1
 gester
-gluts
+gluts 1
 galactopoietic
 geitjie
 gelatination
