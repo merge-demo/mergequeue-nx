@@ -2441,7 +2441,7 @@ empeople
 entophytal 1
 espinel
 euphausid
-epitaxial
+epitaxial 1
 earthnut
 exciting
 exciple
