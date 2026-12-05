@@ -17757,7 +17757,7 @@ ducdame
 diplocoria
 defector 1
 duchan
-diagraph
+diagraph 1
 demythologize
 dorsigrade
 dwining
