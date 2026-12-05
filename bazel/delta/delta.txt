@@ -14662,7 +14662,7 @@ disemboguement
 djave
 doubtfully 1
 drill
-djebels
+djebels 1
 djehad
 deferens
 djellabah
