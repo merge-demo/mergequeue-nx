@@ -9887,7 +9887,7 @@ chemosynthesis
 chemosynthetic
 chemosmoses
 chemosmotic
-consumptible
+consumptible 1
 calpacks
 caleches
 clays
