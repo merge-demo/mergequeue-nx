@@ -9426,7 +9426,7 @@ geminally
 gitksan
 goldtit
 garbline 1
-glorify
+glorify 1
 gobia
 galliot
 gouramis 1
