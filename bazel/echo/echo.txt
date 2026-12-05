@@ -8972,7 +8972,7 @@ eleaticism
 endopleurite
 erratics
 erythrocytes
-exhilarant
+exhilarant 1
 explorative 1
 emboldening
 enjoinment
