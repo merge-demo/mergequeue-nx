@@ -9304,7 +9304,7 @@ antrectomy
 alophas
 alorcinic 1
 alosa 1
-adjustive
+adjustive 1
 alouette
 androsphinxes
 alout 1
