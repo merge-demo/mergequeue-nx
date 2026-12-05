@@ -7964,7 +7964,7 @@ fibrinogenous
 fitness 1
 freestones
 foreshow
-flatfoot
+flatfoot 1
 fistulous
 flajolotite
 flagrantly
