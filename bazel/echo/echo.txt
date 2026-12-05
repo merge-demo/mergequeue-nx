@@ -806,7 +806,7 @@ electrophotography
 ectasis
 endothia 1
 enoil
-exequies
+exequies 1
 expulsed
 ectental
 eloigner
