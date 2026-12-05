@@ -6289,7 +6289,7 @@ cofermentation
 colourize 1
 crescence
 cravingly
-cecchine
+cecchine 1
 cabbaged 1
 caulocarpic
 caulomic 1
