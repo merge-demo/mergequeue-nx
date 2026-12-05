@@ -4278,7 +4278,7 @@ disgustful 1
 dikaryophase
 delumbate
 donar
-decoagulated
+decoagulated 1
 dramatize
 differentials
 delusionary
