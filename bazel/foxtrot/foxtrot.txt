@@ -6867,7 +6867,7 @@ forthby
 ferritungstite
 fattiest 1
 farewell
-fiery
+fiery 1
 flasks
 friability
 flourished
