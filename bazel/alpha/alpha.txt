@@ -22524,7 +22524,7 @@ ataunto
 antelopian
 antivirotic
 accessioned
-atavi
+atavi 1
 anansi 1
 atavic
 atmoclastic
