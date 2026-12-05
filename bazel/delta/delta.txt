@@ -12126,7 +12126,7 @@ downshifting
 disestablishing
 diminuent
 disestablismentarian 1
-disreputed
+disreputed 1
 drapers
 doorknobs
 dialogism
