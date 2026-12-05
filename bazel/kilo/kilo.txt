@@ -3888,7 +3888,7 @@ kexwitcrvrm 1
 kexx 1
 kexxlmzeexfmt
 kexy
-key
+key 1
 keyba
 keybfzgudr
 keyde
