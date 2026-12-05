@@ -16514,7 +16514,7 @@ calendar
 coinheritance 1
 correlative
 clogmaking
-clogwheel 1
+clogwheel 2
 canners
 clogwyn
 clogwood
