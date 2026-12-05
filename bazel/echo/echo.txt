@@ -232,7 +232,7 @@ earwigginess 1
 exsiccation
 emmetrope
 environs
-enhaulse
+enhaulse 1
 exceptively 1
 earwigs
 exulcerated
