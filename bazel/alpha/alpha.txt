@@ -10270,7 +10270,7 @@ auxoblast 1
 amelcorn
 alchemister
 amelet
-ameliorableness
+ameliorableness 1
 amylocellulose
 anhydrated
 acidific
