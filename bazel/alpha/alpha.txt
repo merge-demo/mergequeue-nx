@@ -19385,7 +19385,7 @@ aerocar
 abysms
 argentines
 atheistical 1
-anchoretical
+anchoretical 1
 administratrix
 amuser
 argentan
