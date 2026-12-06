@@ -14387,7 +14387,7 @@ curdler
 circumvolve 1
 circumvolved
 circumzenithal
-circus
+circus 1
 circusy
 correspondents
 consolableness
