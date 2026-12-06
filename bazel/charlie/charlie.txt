@@ -16325,7 +16325,7 @@ clags 1
 capacitation
 cliquedom
 cliqueier
-cretinize
+cretinize 1
 cliqueyness
 cytome
 cliques
