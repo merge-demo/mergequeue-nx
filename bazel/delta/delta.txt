@@ -7447,7 +7447,7 @@ detrivorous
 dervish
 damn
 doggereled 1
-doebird
+doebird 1
 detrude
 darbha
 diplegic
