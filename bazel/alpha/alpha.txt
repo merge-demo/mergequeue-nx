@@ -17427,7 +17427,7 @@ aftershave 1
 apotropous
 anthomedusan
 aldimine
-adoxies
+adoxies 1
 apofenchene
 anodizing
 astronomer
