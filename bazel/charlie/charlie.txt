@@ -4692,7 +4692,7 @@ celiocele
 carpals
 chela
 carpathian
-carped
+carped 1
 carpellary
 cytinaceous
 composograph
