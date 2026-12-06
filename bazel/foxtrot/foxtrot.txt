@@ -8237,7 +8237,7 @@ forficulidae
 forfoughten 1
 finestra
 faltering
-forgat
+forgat 1
 flavines
 footwork
 forgather
