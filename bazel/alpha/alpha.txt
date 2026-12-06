@@ -13004,7 +13004,7 @@ accommodable
 alfridaric
 angustura
 angwich
-aphorismic
+aphorismic 1
 archly
 anhaemolytic
 agios
