@@ -4249,7 +4249,7 @@ frogmouths
 fracases
 freakishness 2
 fatting 1
-fireplug
+fireplug 1
 firepot 1
 foreflank
 fructoside
