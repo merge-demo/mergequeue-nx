@@ -2801,7 +2801,7 @@ apachette
 awork
 antiferromagnetic
 austronesian
-amaxomania
+amaxomania 1
 asphyxiative
 acidophile
 axiological
