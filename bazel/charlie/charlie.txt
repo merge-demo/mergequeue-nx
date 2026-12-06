@@ -26610,7 +26610,7 @@ coumarone
 compassionating 1
 council
 councillors
-councillorship
+councillorship 1
 councilman
 councilmanic
 councilmen
