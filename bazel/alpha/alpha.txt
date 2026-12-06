@@ -20595,7 +20595,7 @@ architricline
 anurous
 arthrodonteae 1
 avicularium
-alteza
+alteza 1
 actinomere
 athecate
 ating
