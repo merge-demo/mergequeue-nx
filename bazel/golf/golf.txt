@@ -3477,7 +3477,7 @@ gastrologer
 glazing
 genoa 1
 gallanting 1
-glasgow
+glasgow 1
 gallophobia
 graptomancy
 gourdlike
