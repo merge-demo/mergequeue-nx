@@ -10377,7 +10377,7 @@ chieftaincy 1
 chieftainess
 chieftainry
 complexify
-chieftainries
+chieftainries 1
 concludendi
 chirring
 chivalric
