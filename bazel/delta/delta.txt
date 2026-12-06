@@ -7676,7 +7676,7 @@ deviancy
 dogcatcher
 disquantity
 difform
-deviated 1
+deviated 2
 disenthronement 1
 deviately
 dramatical
