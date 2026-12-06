@@ -6607,7 +6607,7 @@ ectocarpaceous
 emm
 epodes
 episcopalians
-enterocyst
+enterocyst 1
 ebonised
 etcher
 entreating
