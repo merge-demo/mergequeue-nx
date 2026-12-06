@@ -1481,7 +1481,7 @@ fibry
 frizzes
 flunkyhood
 floatability 1
-fungillus
+fungillus 1
 faucre
 faultiest
 fishmeal
