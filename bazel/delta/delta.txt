@@ -2742,7 +2742,7 @@ deductibility
 decoration
 diogenic
 decorator
-deliberated 1
+deliberated 2
 disaffiliate
 devonshire
 dictates
