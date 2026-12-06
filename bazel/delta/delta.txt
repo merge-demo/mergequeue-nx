@@ -6289,7 +6289,7 @@ disarming 1
 decarboxylation
 dehydrates
 dehydrators
-dermatoplasm
+dermatoplasm 1
 diapositive
 deluminize
 deozonizer
