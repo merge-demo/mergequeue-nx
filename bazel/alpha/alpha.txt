@@ -14936,7 +14936,7 @@ anticlockwise
 asphaltum
 anticlogging
 averroism
-anticoagulant
+anticoagulant 1
 anticoagulation 1
 anticoagulative
 acariasis
