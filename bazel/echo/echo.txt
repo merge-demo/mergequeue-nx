@@ -7028,7 +7028,7 @@ embladder 1
 electrotitration 1
 enamourment
 explorable
-effigiating
+effigiating 1
 estated
 emetines
 extradialectal
