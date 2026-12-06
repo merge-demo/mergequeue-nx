@@ -5116,7 +5116,7 @@ fishiest
 fainness
 flashgun
 fifteenth 1
-factitive 1
+factitive 2
 fict
 furnishment
 furculae
