@@ -10072,7 +10072,7 @@ awakes
 appulsive
 axmen 1
 antiformant
-amblycephalus
+amblycephalus 1
 atmology
 amblydactyla
 asymptomatically 1
