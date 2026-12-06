@@ -3885,7 +3885,7 @@ glumpy
 glazed
 gloweringly 1
 gigahertzes
-galloperdix
+galloperdix 1
 gigaherz
 gymnarchidae
 genips
