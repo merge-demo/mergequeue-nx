@@ -1791,7 +1791,7 @@ gambados
 guiba 1
 guaycuruan 2
 galliambic
-gastrorrhea
+gastrorrhea 1
 graecizes
 goutiest
 gonadial
