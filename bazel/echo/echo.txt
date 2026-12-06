@@ -11932,7 +11932,7 @@ excess
 epithelia
 equestrienne
 ericineous
-excessively 1
+excessively 2
 ecole 1
 espousals
 endamebas
