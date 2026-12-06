@@ -2286,7 +2286,7 @@ filator
 fraudlessly 1
 feuterer
 fashionless
-fundable 1
+fundable 2
 foambow
 filicales
 formulable
