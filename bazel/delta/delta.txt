@@ -4856,7 +4856,7 @@ diestrum
 dognapers 1
 durableness 1
 demonise
-dactyliotheca
+dactyliotheca 1
 dodlet
 deaneries
 ductile
