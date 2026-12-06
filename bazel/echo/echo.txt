@@ -12029,7 +12029,7 @@ effectuality
 enforceability
 enamelled 1
 epidialogue
-exclusivistic
+exclusivistic 1
 exclusivity
 effluents
 excogitated
