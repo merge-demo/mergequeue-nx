@@ -6229,7 +6229,7 @@ focusable
 fascinative 1
 formwork
 fermentitious
-foundationary
+foundationary 1
 ferrimagnetic
 fractionating 3
 fluffiness
