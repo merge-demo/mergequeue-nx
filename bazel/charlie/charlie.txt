@@ -7624,7 +7624,7 @@ cerebrosclerosis
 cerebroscope
 codewords
 cerebrose
-campanula
+campanula 1
 chargers
 calathisci
 calcarated
