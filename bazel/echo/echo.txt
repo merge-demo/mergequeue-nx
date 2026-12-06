@@ -6323,7 +6323,7 @@ exteriorising
 endpapers
 echinosphaerites
 enharmonically 1
-earnful
+earnful 1
 emodin
 embrocation
 ejusd
