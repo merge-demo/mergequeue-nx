@@ -5129,7 +5129,7 @@ daubes
 dumber
 dendrologous 1
 derivatives
-devorative
+devorative 1
 dextrosinistral
 dundee
 dopamine
