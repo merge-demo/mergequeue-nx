@@ -21119,7 +21119,7 @@ ascribe
 artificer
 ascriptions
 abuttal 1
-ascriptitious
+ascriptitious 1
 ascriptitius
 aponeurotic
 aummbulatory
