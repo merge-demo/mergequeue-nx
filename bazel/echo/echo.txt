@@ -3524,7 +3524,7 @@ emirates
 eproboscidea
 explementary 1
 endow
-encarpi
+encarpi 1
 embodiers
 embodies 1
 elevens
