@@ -10353,7 +10353,7 @@ gangbuster
 geum
 goadlike
 gallivorous 1
-glaur
+glaur 1
 grouseberry
 gelate
 garretmaster
