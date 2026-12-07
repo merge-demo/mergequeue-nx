@@ -1281,7 +1281,7 @@ galium
 glyphographer 1
 gumpus
 grallina
-gnatsnapper 1
+gnatsnapper 2
 ganges
 granch
 giddying
