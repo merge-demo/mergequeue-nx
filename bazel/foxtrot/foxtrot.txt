@@ -7548,7 +7548,7 @@ fuzils
 foretake 1
 fructokinase
 funebrial
-formers
+formers 1
 falconries
 fragor
 fernseed
