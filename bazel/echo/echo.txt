@@ -13113,7 +13113,7 @@ engarrison
 encoded
 electrothermotic 1
 electrochemically
-entermete
+entermete 1
 epistolization
 excruciation
 engages
