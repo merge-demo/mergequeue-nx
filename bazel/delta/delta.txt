@@ -11730,7 +11730,7 @@ deprivation
 dockhands
 detectable
 dyscrasic 1
-demissness
+demissness 1
 dactylologies
 dimane
 decoupage
