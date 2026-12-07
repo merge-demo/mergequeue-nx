@@ -10219,7 +10219,7 @@ cleruchic
 chiasms
 chiasmus
 coeline 1
-curacao
+curacao 1
 chiastoneural
 chiastoneury
 chalone
