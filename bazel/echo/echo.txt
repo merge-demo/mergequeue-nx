@@ -6180,7 +6180,7 @@ enthrallment
 ectoparasitic 1
 embronze
 evagation
-entertainers
+entertainers 1
 entrancing
 eyepoints
 eustatic
