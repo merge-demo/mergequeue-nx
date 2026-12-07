@@ -22467,7 +22467,7 @@ aleurones
 astrophotographic
 astrophotometer 1
 astroscopy
-autocratorical
+autocratorical 1
 astroscopus
 astrospectral
 acrasiaceae
