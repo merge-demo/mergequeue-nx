@@ -3349,7 +3349,7 @@ flench
 furuncle
 fidge 1
 frogfoot
-fractionally
+fractionally 1
 fidgeted
 fractals
 faultage
