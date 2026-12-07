@@ -11776,7 +11776,7 @@ eyelast
 esquireship
 ericetum
 excorticating
-exappendiculate 1
+exappendiculate 2
 empover
 exarate
 egyptianization
