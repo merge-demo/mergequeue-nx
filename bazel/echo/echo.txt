@@ -13133,7 +13133,7 @@ enzymic
 extradicted
 equipendent 1
 exfodiate
-enunciators
+enunciators 1
 eternality
 episioplasty
 experimenter
