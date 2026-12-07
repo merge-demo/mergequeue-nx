@@ -10270,7 +10270,7 @@ flagitiousness
 ferricyanhydric 1
 frolicsome
 fishful
-fratched
+fratched 1
 frammit
 fibrinolysin 2
 fatheadedness
