@@ -1300,7 +1300,7 @@ former
 foxtails
 fructivorous
 fatbird
-fatefully 1
+fatefully 2
 fanaticise
 findability
 fernambuck
