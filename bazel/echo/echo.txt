@@ -1144,7 +1144,7 @@ equivalved
 eupatrid
 easefulness
 editorship
-editorships 1
+editorships 2
 elasticness
 encrown
 enthrill
