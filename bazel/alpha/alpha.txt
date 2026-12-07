@@ -10609,7 +10609,7 @@ agnations
 amildar
 achordal
 angelicas
-arccosine
+arccosine 1
 avoider
 amylemia
 angiospermic
