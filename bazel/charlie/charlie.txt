@@ -3350,7 +3350,7 @@ caponize
 crispate 1
 caponized
 contrasty
-caponizer
+caponizer 1
 caponizing 1
 caponniere
 capons
