@@ -1089,7 +1089,7 @@ fellatrixes
 fudgy
 fishling
 fastback 1
-farrisite
+farrisite 1
 fleerish
 firehalls
 figulate
