@@ -18926,7 +18926,7 @@ apio
 angili
 arteriostosis
 alsatian
-artilize
+artilize 1
 anthropologist
 aesculapian
 auricle
