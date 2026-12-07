@@ -18538,7 +18538,7 @@ aphrodisian
 animists 1
 apostrophise
 androseme
-arborous
+arborous 1
 arborvitaes
 arcticwards
 amidine
