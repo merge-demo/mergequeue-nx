@@ -1843,7 +1843,7 @@ declinograph
 dewberry
 doorstead
 doughnut 1
-debellator 1
+debellator 2
 darapti
 drugmaker
 decriminalize
