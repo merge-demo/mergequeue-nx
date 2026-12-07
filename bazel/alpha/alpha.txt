@@ -6783,7 +6783,7 @@ angularity
 airbusses 1
 antibias
 axometer
-arid
+arid 1
 altars
 aircraftmen
 aircraftsman
