@@ -11806,7 +11806,7 @@ dacryuria
 drawbridges 1
 dimitted
 discriminatively 1
-despatch
+despatch 1
 discriminativeness
 discriminator
 dirigibility
