@@ -12484,7 +12484,7 @@ anelasticity
 augurship
 antirationalism
 anelectrode
-appui
+appui 1
 anelectrotonus
 ahmadiya 1
 antidotically
