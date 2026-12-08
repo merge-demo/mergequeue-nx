@@ -8284,7 +8284,7 @@ bremia 1
 bewrayer
 besnuff
 bigeminies
-betelnuts
+betelnuts 1
 boers
 bourtrees
 bureaucratically
