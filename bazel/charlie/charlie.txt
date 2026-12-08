@@ -19998,7 +19998,7 @@ contra
 churnstaff
 chrysophyllum
 commemorizing 1
-commenced
+commenced 1
 circumscriptive
 cotillion
 citrylidene
