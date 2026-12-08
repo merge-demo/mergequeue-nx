@@ -9325,7 +9325,7 @@ estop
 erudition
 erinys
 eurythmic
-endosiphon 1
+endosiphon 2
 erugo
 encrusted
 erugos
