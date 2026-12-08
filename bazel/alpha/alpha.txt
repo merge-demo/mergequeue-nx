@@ -12772,7 +12772,7 @@ aubergine
 angiodermatitis 1
 angiodiascopy
 allegiare
-angiogeny
+angiogeny 1
 anyway
 angiohemophilia
 anhelous
