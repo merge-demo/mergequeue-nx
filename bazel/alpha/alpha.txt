@@ -12960,7 +12960,7 @@ acutes
 arbitrations
 achromatising 1
 adjuvants
-apologetics
+apologetics 1
 axine
 angula
 aldus
