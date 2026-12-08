@@ -15308,7 +15308,7 @@ delusional 1
 dialler
 diffuse
 diasporas
-dolphin
+dolphin 1
 dirling
 diospyros
 dolphinfish
