@@ -3132,7 +3132,7 @@ finnick
 fibroenchondroma
 faring
 fulminancy
-fibroferrite 1
+fibroferrite 2
 fundic
 firewarden
 furioso
