@@ -7684,7 +7684,7 @@ foziest
 fruition
 foreturn
 flotter
-furriness 1
+furriness 2
 forspeak
 favourers
 forehoofs
