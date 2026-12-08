@@ -5979,7 +5979,7 @@ favism 1
 firkin
 fawn
 forecasters
-footscald
+footscald 1
 floodwood
 foisty
 fulah
