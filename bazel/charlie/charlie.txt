@@ -4129,7 +4129,7 @@ cardiomegalia
 caffa
 clerihew
 cubed
-chancellor
+chancellor 1
 cardinalities
 cardinally
 cardinalship
