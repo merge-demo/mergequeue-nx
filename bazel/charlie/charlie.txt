@@ -27568,7 +27568,7 @@ colloquialist
 cadency
 cupmaker
 coves
-censured 1
+censured 2
 covet
 cerealin
 covetable
