@@ -8197,7 +8197,7 @@ empowered
 excalfaction
 episiotomies
 episkeletal
-eequinoctium
+eequinoctium 1
 enroots
 ethnicity 1
 expirant
