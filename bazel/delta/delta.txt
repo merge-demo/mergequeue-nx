@@ -1855,7 +1855,7 @@ dermatoglyphics
 devirginator
 debitum
 declaratory 1
-douvecot 1
+douvecot 2
 dorsale
 deblai
 deblaterate
