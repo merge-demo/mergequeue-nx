@@ -3232,7 +3232,7 @@ dents
 defend
 dikast 1
 dolmenic
-demimondaine
+demimondaine 1
 dissentient 1
 distrainor
 defendant
