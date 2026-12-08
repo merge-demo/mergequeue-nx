@@ -2527,7 +2527,7 @@ eviration 1
 emesidae
 entoiled 1
 eternity
-electrolytically
+electrolytically 1
 exuviates
 ephemeromorph 1
 ensete
