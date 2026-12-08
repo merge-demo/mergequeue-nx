@@ -3486,7 +3486,7 @@ defoil
 dorsobranchiata
 defoliants
 defoliate
-defoliations
+defoliations 1
 descending 1
 disjunct
 debilitant 1
