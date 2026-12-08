@@ -8855,7 +8855,7 @@ fator 1
 figeter
 fluidities
 flickers
-fatty 1
+fatty 2
 ferrotypes
 forebye
 facioscapulohumeral
