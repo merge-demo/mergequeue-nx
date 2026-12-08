@@ -8262,7 +8262,7 @@ caucho
 chalcographic
 chalcographical
 chalcographist
-chalcolithic
+chalcolithic 1
 cappae
 coadunation
 chalcomenite
