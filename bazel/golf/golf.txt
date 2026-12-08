@@ -1432,7 +1432,7 @@ gn
 gargle
 gynoeciumcia 1
 gelatinising
-gorcock
+gorcock 1
 genitourinary
 gats
 garsil
