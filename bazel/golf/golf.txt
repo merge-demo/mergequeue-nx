@@ -1279,7 +1279,7 @@ gromatical
 gyrator
 galium
 glyphographer 1
-gumpus
+gumpus 1
 grallina
 gnatsnapper 1
 ganges
