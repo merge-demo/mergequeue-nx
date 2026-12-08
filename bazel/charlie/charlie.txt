@@ -26669,7 +26669,7 @@ contendere
 chilognatha 1
 churly
 cottonweed
-chemoautotrophic
+chemoautotrophic 1
 cobus
 carotins
 counteractively
