@@ -2887,7 +2887,7 @@ formicarium 1
 frabjously
 formats
 frouncing
-foaled
+foaled 1
 flowstone
 fractioning
 fettlings
