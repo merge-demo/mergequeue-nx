@@ -14283,7 +14283,7 @@ circumnutation 1
 cooperatively
 circumorbital
 circumpacific
-circulet
+circulet 1
 ciliectomy
 composedly
 circumpallial
