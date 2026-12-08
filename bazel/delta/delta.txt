@@ -12462,7 +12462,7 @@ dishwashers
 dichlone
 distemperature
 demonstrant 1
-dishwashings
+dishwashings 1
 dibromobenzene
 doglegged
 dard
