@@ -988,7 +988,7 @@ gouge
 greasebush
 glyconin
 glycogenesis
-goldhammer 1
+goldhammer 2
 ganderess 1
 gamester
 grimace
