@@ -7460,7 +7460,7 @@ groundswells 1
 gonococcal
 glub 1
 goldfish
-geologising 1
+geologising 2
 gourded
 gospelist
 granuliferous
