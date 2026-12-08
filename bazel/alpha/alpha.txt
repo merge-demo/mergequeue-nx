@@ -23054,7 +23054,7 @@ alumium 1
 arterialisation
 aguardiente
 accusative
-appetencies
+appetencies 1
 asphyxial
 attacking
 arpeggiated 1
