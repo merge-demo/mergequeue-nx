@@ -7039,7 +7039,7 @@ enactory
 embellished
 epiphenomenon 1
 eundem
-emote
+emote 1
 entrapping
 entrustment
 eurygaea
