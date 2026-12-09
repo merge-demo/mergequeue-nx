@@ -4934,7 +4934,7 @@ facetiously
 flatteringly
 fergusite 1
 frenetic
-formly
+formly 1
 fchar
 fluidised
 foining
