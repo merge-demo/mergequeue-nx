@@ -9154,7 +9154,7 @@ frolicked
 fabrications
 fungosity 1
 freights
-fondue
+fondue 1
 formidolous
 fossorial
 fractionization 1
