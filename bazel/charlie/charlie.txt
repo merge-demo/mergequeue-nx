@@ -15755,7 +15755,7 @@ cleanest
 chinching
 caissoned 1
 cleanhanded
-capistrate
+capistrate 1
 conducting
 cabbagetown
 cleanings
