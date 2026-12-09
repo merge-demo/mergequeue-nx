@@ -5305,7 +5305,7 @@ glycerin
 gamelan
 gromil 1
 glycerite
-gigmanism
+gigmanism 1
 glycerolate
 gymnadeniopsis
 glyceroxide
