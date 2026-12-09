@@ -5499,7 +5499,7 @@ goods
 gentlemen 1
 goodyera
 goldilocks 1
-glisten
+glisten 1
 guttering
 glimmery
 gigeria
