@@ -3930,7 +3930,7 @@ engreen
 exogamic
 electrogalvanize 1
 emmetropy
-equationally
+equationally 1
 endplates
 enanthem
 emmett
