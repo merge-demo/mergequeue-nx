@@ -4253,7 +4253,7 @@ gilty
 gluttonise
 gynantherous 1
 gonadectomized
-goliath
+goliath 1
 gammoned
 gynarchic
 gazella
