@@ -17983,7 +17983,7 @@ alpinism
 approximal
 approximants
 ambits
-ashkenazic
+ashkenazic 1
 antiheroic
 acridly
 aerialists
