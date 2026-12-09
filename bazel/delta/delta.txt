@@ -13954,7 +13954,7 @@ discohexaster
 distomatosis 1
 doryphorus
 diactin
-daubreelite
+daubreelite 1
 dichroism
 deys
 distomatous
