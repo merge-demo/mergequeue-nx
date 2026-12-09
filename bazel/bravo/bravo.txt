@@ -8111,7 +8111,7 @@ besieging
 bloodhound
 bidiagonal 1
 balsamodendron
-bidimensional
+bidimensional 1
 binucleate
 barble
 befouls 1
