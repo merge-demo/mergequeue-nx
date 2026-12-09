@@ -6562,7 +6562,7 @@ flysches 1
 flattened
 feaked
 fluxile
-faunistical
+faunistical 1
 fluxionist
 fluxive
 fouett
