@@ -26687,7 +26687,7 @@ counteradvance
 colossuswise
 catagories
 cheatingly
-counteragency
+counteragency 1
 counteragitate
 counteralliance 1
 cyanosed
