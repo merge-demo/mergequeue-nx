@@ -5268,7 +5268,7 @@ dialogistic 1
 demarcations
 denseness
 dorsel
-depauperized
+depauperized 1
 densify
 disqualifications
 didelphic
