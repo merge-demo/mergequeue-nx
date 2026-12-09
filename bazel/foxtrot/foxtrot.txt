@@ -4725,7 +4725,7 @@ frumentarious 1
 flabbergast
 forkfuls
 fougue
-feathermonger
+feathermonger 1
 fobbing
 fijian
 fulgor
