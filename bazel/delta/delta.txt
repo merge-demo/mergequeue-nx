@@ -8219,7 +8219,7 @@ demurrer 1
 decouples
 dyadics
 diadkokinesia
-diadochi
+diadochi 1
 ductible
 depigment
 deossify
