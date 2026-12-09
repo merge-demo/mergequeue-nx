@@ -19476,7 +19476,7 @@ appestat 1
 argive
 anoperineal
 arlene
-argle
+argle 1
 astir 1
 abjure
 arglebargle 1
