@@ -5193,7 +5193,7 @@ behoove
 blennocele 1
 befringe
 branchiata
-befringes
+befringes 1
 befringing
 butenes
 broadwife
