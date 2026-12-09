@@ -6918,7 +6918,7 @@ gestations
 galacthidrosis 1
 gaoling
 geochemically
-goodishness
+goodishness 1
 grallatores
 gastight
 groupthink
