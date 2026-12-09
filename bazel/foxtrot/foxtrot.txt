@@ -7434,7 +7434,7 @@ faience
 firefall 1
 floperoo
 forevalue
-firstship
+firstship 1
 forcibility
 forcibleness
 filosa 1
