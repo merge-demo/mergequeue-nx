@@ -7776,7 +7776,7 @@ exotisms
 easternmost 1
 embolite
 expedientially
-episodes
+episodes 1
 electrodynamical
 etymologies
 endophytal
