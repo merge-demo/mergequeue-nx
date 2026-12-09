@@ -10253,7 +10253,7 @@ exactingly 1
 eudorina
 epicurish
 estafet
-evectic
+evectic 1
 economical
 ethyne
 elucidatory 1
