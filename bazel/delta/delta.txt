@@ -11905,7 +11905,7 @@ disdenominationalize
 dishonorableness
 disdiapason 1
 disdodecahedroid
-delegatus
+delegatus 1
 doughtiness
 distinguished
 dalliance 1
