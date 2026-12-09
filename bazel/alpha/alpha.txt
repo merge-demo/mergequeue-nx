@@ -1065,7 +1065,7 @@ assortments 1
 arghool
 albertustaler
 abuna
-askew
+askew 1
 abundance 1
 accurtation
 ammoniojarosite
