@@ -2697,7 +2697,7 @@ ferventness
 frighteningness
 floodwall
 fishify
-flamant 1
+flamant 2
 frenzies
 flambe
 faithing
