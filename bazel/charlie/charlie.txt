@@ -26692,7 +26692,7 @@ counteragitate
 counteralliance 1
 cyanosed
 counterannouncement
-counterarch
+counterarch 1
 compulsative
 chende
 cloisters
