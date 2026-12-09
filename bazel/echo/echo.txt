@@ -2429,7 +2429,7 @@ essayical
 excoriates
 epistle
 eumenidean 1
-empiristic
+empiristic 1
 esloign
 ehrwaldite
 ethionamide
