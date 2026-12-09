@@ -11952,7 +11952,7 @@ apostrophal
 anaphylactin
 anaphylactogenic
 anaphylatoxin
-apectomy
+apectomy 1
 anaphyte
 alkoxide
 acron
