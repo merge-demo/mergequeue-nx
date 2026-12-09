@@ -12633,7 +12633,7 @@ discourage 1
 duntle
 daredevils
 drate
-delegant
+delegant 1
 dertrotheca
 defaultant
 descendentalist
