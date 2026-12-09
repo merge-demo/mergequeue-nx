@@ -1686,7 +1686,7 @@ felonous
 fearingly 1
 ferineness
 fearless
-forehammer
+forehammer 1
 frangible
 ferrament
 fleeching
