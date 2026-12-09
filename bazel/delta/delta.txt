@@ -9220,7 +9220,7 @@ dentinoma
 dieing
 deprovincialize
 dagged
-dramshops
+dramshops 1
 derat 1
 dyeings
 discontented
