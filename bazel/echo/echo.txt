@@ -4329,7 +4329,7 @@ endothelioid
 entrenches
 esture
 elytroclasia 1
-expulsive
+expulsive 1
 expansibleness
 enactor
 epigrammatize
