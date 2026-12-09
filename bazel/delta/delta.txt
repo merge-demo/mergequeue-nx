@@ -12882,7 +12882,7 @@ dismissed
 distemperate
 dismisses
 dismissing 1
-dismissory
+dismissory 1
 discographically 1
 dysmnesia
 dysmorphophobia
