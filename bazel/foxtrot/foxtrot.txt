@@ -11162,7 +11162,7 @@ fungia
 fremdness
 flyblowing 1
 fungian
-felspar
+felspar 1
 fungibility
 fadeout
 fideists
