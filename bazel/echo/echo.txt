@@ -13130,7 +13130,7 @@ erymanthian
 euthyneurous
 evolved
 enzymic
-extradicted
+extradicted 1
 equipendent 1
 exfodiate
 enunciators
