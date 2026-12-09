@@ -2350,7 +2350,7 @@ electrocardiogram
 enclear
 ever
 electrocardiographic 1
-euphuistic
+euphuistic 1
 explorational
 entocele
 explosive
