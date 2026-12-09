@@ -5578,7 +5578,7 @@ dependabilities 1
 donatistic
 dibber
 dustfall
-draftable 1
+draftable 2
 depended
 dolichopellic
 dependence
