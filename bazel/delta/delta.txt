@@ -6167,7 +6167,7 @@ droshkies
 dolours 1
 decrepitness
 derestrict
-disputations
+disputations 1
 derf
 dechlorinating
 debentures
