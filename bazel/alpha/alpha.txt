@@ -17940,7 +17940,7 @@ approbations 1
 arghel
 approbative
 approbativeness
-absorbents
+absorbents 1
 apprompt 1
 aloud
 appropinquate
