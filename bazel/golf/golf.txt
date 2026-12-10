@@ -6320,7 +6320,7 @@ gargantua
 gauster
 globetrotters
 geochemists
-glossalgia
+glossalgia 1
 geophysics 1
 gruneritization
 grubstaker 1
