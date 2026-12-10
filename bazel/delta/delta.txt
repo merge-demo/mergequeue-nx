@@ -5796,7 +5796,7 @@ deportability
 deportations 1
 decriminalized
 dissipatedly
-dewer
+dewer 1
 disoxygenate
 dainties
 datableness
