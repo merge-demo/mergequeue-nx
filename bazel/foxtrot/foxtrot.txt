@@ -8849,7 +8849,7 @@ fossorious
 fossulae
 faltche
 flatfishes
-featureless
+featureless 1
 fostered
 fator 1
 figeter
