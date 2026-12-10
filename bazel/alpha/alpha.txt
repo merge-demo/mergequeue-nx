@@ -9109,7 +9109,7 @@ antitheologian
 abdicator
 acuminating 1
 alluring
-advancingly
+advancingly 1
 adenalgy
 atebrin
 adnation
