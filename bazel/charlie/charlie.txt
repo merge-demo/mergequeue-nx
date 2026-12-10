@@ -24951,7 +24951,7 @@ corbicula
 corbiculate 1
 cellulolytic
 campaniform
-corbiculum
+corbiculum 1
 corbie
 clupeodei
 corbies
