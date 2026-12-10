@@ -10112,7 +10112,7 @@ ethereality
 epiboly
 etherealization 1
 earthlike
-extrusible
+extrusible 1
 endorses
 ethereally 1
 entwined
