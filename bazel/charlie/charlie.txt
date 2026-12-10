@@ -3593,7 +3593,7 @@ carabidae
 checkle
 chrisoms
 carabidan
-carabidoid
+carabidoid 1
 carabids
 cappy
 colorist
