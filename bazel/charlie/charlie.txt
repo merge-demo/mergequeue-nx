@@ -17787,7 +17787,7 @@ calculous
 coddlers
 coddles 1
 codebooks
-codebreaker
+codebreaker 1
 codebtor
 conceptualizations
 codebtors
