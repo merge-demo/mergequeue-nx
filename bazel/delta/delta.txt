@@ -4656,7 +4656,7 @@ drysalter
 dislodging
 decem
 dualisms 1
-deliming
+deliming 1
 demiss
 dryopithecid
 demivolt
