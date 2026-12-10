@@ -24547,7 +24547,7 @@ coper
 copernican
 creatophagous
 citrinous
-cassonade
+cassonade 1
 copernicus
 cholecystojejunostomy
 clodhopperish
