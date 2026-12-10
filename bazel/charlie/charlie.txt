@@ -27522,7 +27522,7 @@ corpus
 cocas 1
 canephoros
 covenance
-cammed
+cammed 1
 covenantal
 corrodant
 cypridinoid
