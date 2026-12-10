@@ -7768,7 +7768,7 @@ foremen
 fanbearer 1
 ferroprussic
 fruitwise
-fractionize
+fractionize 1
 flyflower
 fabliau
 fogyish
