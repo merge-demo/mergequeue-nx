@@ -3697,7 +3697,7 @@ gaslighted 1
 gelastic
 grapsus
 ghostfishes
-garrisonism
+garrisonism 1
 gallinae
 gnathite
 goalmouth
