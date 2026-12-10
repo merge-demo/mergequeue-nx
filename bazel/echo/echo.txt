@@ -8796,7 +8796,7 @@ el
 ectoskeleton
 ekename
 erasers 1
-effectuate
+effectuate 1
 eventuations
 eldmother
 equestrial
