@@ -17996,7 +17996,7 @@ dulcification 1
 dropforging
 dislodgeable
 disseminator
-deporture
+deporture 1
 dentelle
 dyers
 dulcified
