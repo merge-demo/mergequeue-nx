@@ -18589,7 +18589,7 @@ duskness
 dust
 delphian
 dustbins
-dustcart
+dustcart 1
 devocalisation
 distance 1
 dustcover
