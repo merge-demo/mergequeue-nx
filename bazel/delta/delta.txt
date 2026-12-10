@@ -4790,7 +4790,7 @@ demihag
 dodecatylic
 deair
 disseizor 1
-deanimalize
+deanimalize 1
 diemaker
 dentalizing
 disenslave
