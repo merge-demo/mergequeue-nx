@@ -2874,7 +2874,7 @@ disjointedness
 doveling
 disgenius
 deepest
-denticles 1
+denticles 2
 dictyopteris
 decumbent
 disfurnishment
