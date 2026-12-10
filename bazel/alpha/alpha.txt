@@ -15438,7 +15438,7 @@ antimasquer
 attitude 1
 abba
 anhedonic
-afterstrain
+afterstrain 1
 adversa
 argenton
 adjurations
