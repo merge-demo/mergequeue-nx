@@ -23890,7 +23890,7 @@ contubernal
 channelwards
 contubernial
 contumacy
-ciceronic
+ciceronic 1
 contumacious 1
 cantel
 ciguatera
