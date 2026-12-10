@@ -3901,7 +3901,7 @@ feckless
 figurato
 fionnuala 1
 fanwe
-foregrounds 1
+foregrounds 2
 frequencies
 fortyfive 1
 fits
