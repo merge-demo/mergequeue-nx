@@ -16176,7 +16176,7 @@ demospongiae
 dowagers
 dispersions 2
 dertra
-degas
+degas 1
 droplet
 desalinized
 deweylite 1
