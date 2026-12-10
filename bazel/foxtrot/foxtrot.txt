@@ -8562,7 +8562,7 @@ flapdoodle
 formby 1
 foeture
 fumaric
-frightment
+frightment 1
 fanfarons
 frownful
 fornaxid
