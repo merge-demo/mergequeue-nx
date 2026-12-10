@@ -3792,7 +3792,7 @@ flightiest
 firstlings 1
 fissurella
 filming
-firnification
+firnification 1
 flannelling
 frugivora
 formativeness
