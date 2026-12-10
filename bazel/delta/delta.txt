@@ -3149,7 +3149,7 @@ defaults
 decked
 defaulture
 dayworker
-dialings 1
+dialings 2
 doat
 defeasibility
 dacryohelcosis 1
