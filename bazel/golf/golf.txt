@@ -3575,7 +3575,7 @@ garnishes
 guacho
 gewgaws
 ghan 1
-glowerer 1
+glowerer 2
 groper
 ghanaian
 glimpsing
