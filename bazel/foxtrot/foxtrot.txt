@@ -9862,7 +9862,7 @@ fakement
 feminize
 funge 1
 feria
-fundatorial
+fundatorial 1
 flavanthrone
 fogeys
 feridgi
