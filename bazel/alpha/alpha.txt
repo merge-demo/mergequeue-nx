@@ -10963,7 +10963,7 @@ arbitrer
 acceptant 1
 autodialers
 asbestine
-amoebobacter
+amoebobacter 1
 anglomaniac
 apulse
 abolitionary
