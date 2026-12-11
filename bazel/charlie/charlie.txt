@@ -19718,7 +19718,7 @@ combinative
 counterrotating
 combinator
 combinatory
-combinatorial 1
+combinatorial 2
 combinatorially
 combinators
 copaiva
