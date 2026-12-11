@@ -25072,7 +25072,7 @@ counterbalancing
 coregnant 1
 coregonid
 coregonoid
-chlorinate
+chlorinate 1
 coreidae
 caeciform
 californians
