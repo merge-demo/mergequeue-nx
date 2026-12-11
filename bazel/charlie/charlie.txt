@@ -11720,7 +11720,7 @@ cygnine
 chondrilla
 chondrinous
 crotalism
-cirrhotic 1
+cirrhotic 2
 chondrioma
 churlhood
 chondriomere
