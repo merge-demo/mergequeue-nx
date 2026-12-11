@@ -10407,7 +10407,7 @@ granitelike
 gigot
 geejee
 glareworm
-graduality 1
+graduality 2
 gnotobiotic
 guidecraft
 gutturalness
