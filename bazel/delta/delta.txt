@@ -1964,7 +1964,7 @@ disyllabism
 deburr
 divulgatory
 debus 1
-decanally
+decanally 1
 defying
 debused 1
 doohickey
