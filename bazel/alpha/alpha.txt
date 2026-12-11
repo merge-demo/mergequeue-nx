@@ -6828,7 +6828,7 @@ airgraphics 1
 anisometropia
 androcyte
 airhead
-ascula
+ascula 1
 aquiculturist
 aeromarine
 airified
