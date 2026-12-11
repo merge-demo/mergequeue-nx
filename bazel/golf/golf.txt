@@ -2027,7 +2027,7 @@ galatae
 goitrogenicity
 groof 1
 gainsayers
-glacon
+glacon 1
 gonna
 giggly
 gel
