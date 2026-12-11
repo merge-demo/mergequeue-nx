@@ -11425,7 +11425,7 @@ escorting 1
 eicosane
 explorers
 eluctation
-enhaloing
+enhaloing 1
 expenditor
 encephalosis
 edgebone
