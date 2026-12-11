@@ -1098,7 +1098,7 @@ flyings
 farruca
 farseer
 frenchwoman 1
-frondescence
+frondescence 1
 foughten
 farsighted
 fleabites
