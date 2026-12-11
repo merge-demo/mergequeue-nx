@@ -253,7 +253,7 @@ gillers
 gainage 1
 griselda
 greenlandic 2
-geologizing
+geologizing 1
 ghostlike 1
 gambrelled
 glamorous
