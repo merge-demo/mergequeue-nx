@@ -2897,7 +2897,7 @@ echoizing
 epergne
 engilds
 escalators 1
-exocycloida
+exocycloida 1
 eleven
 eegrass
 extraparochially
