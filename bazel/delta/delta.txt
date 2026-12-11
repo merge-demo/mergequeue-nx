@@ -17968,7 +17968,7 @@ deplorers 1
 depauperation
 danish
 domanial
-decompensate
+decompensate 1
 deplumate
 dukedoms
 decongestive
