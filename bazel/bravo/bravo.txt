@@ -16029,7 +16029,7 @@ bronchotome 1
 belucki
 bronchotracheal
 bozos
-bespectacled
+bespectacled 1
 brindle
 barythymia
 basifiers
