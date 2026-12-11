@@ -717,7 +717,7 @@ danceability
 danceable
 demoniacs 1
 danced
-diddled
+diddled 1
 degasification
 dancers
 disleaving
