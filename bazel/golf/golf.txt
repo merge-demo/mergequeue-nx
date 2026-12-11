@@ -10782,7 +10782,7 @@ gammadia 1
 grandevous
 gandered
 gignitive 1
-gamesomely
+gamesomely 1
 gaincall
 guttated
 gorki
