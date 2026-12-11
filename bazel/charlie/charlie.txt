@@ -11459,7 +11459,7 @@ crotaloid
 chocks 1
 chocoan
 chocolate
-chocolatey
+chocolatey 1
 chine
 chocolates 1
 chocolatiere
