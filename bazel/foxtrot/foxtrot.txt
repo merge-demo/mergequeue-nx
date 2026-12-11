@@ -11138,7 +11138,7 @@ freeings
 faiences
 fiats
 frumperies 1
-flocculence
+flocculence 1
 fernlike
 foederal
 fruitiest
