@@ -31528,7 +31528,7 @@ coelenteron
 cursitate
 creirgist
 coadjute
-cursive
+cursive 1
 conveyal
 cursives
 chorused
