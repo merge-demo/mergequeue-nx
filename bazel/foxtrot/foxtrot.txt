@@ -8403,7 +8403,7 @@ filiate
 fiberfill 1
 futhorcs
 forlive
-foreking
+foreking 1
 fictively
 frauder
 fuseboard
