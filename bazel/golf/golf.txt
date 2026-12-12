@@ -4800,7 +4800,7 @@ gastropleuritis 1
 gyniatrics
 grandiloquent
 gravedo
-glorifies
+glorifies 1
 gibbosity
 governorship
 galgal 1
