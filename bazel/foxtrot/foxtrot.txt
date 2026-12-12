@@ -10717,7 +10717,7 @@ fructified
 fascistize 1
 filagree
 fringelike
-faenus
+faenus 1
 flam
 flotsams
 fideisms
