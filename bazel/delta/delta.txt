@@ -11289,7 +11289,7 @@ dimethyldiketone
 deadeyes
 dimmable
 discarded
-dulceness 1
+dulceness 2
 dalliers 1
 drainageway
 difluoride
