@@ -4567,7 +4567,7 @@ carnifexes
 cationic
 carnification
 carnificial
-carnifies
+carnifies 1
 colonel
 cnidocell 1
 carniform
