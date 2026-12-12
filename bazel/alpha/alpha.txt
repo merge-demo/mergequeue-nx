@@ -18875,7 +18875,7 @@ anatropia
 archidiaconate 1
 archididascalos
 arouse
-archidome
+archidome 1
 astronomers
 audient
 anaemia
