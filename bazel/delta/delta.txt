@@ -2234,7 +2234,7 @@ diapalma 1
 doddery
 dearsenicate
 divulgences
-diocesan
+diocesan 1
 droschken
 derrire
 dosages
