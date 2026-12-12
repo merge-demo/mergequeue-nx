@@ -5121,7 +5121,7 @@ circumrenal
 casebox 1
 cased
 cisatlantic
-convulsionism
+convulsionism 1
 casefy
 corneter
 counterenamel
