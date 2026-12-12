@@ -8836,7 +8836,7 @@ accentors
 allocations
 amyosthenia 1
 amender
-adeptly
+adeptly 1
 adamastor
 anaphora
 aditus
