@@ -127,7 +127,7 @@ gyros
 gangrening 1
 gadroonage 1
 gadrooning 1
-gersum 1
+gersum 2
 glacises
 granulize 1
 gageable
