@@ -7048,7 +7048,7 @@ appraisingly
 akebia 1
 actinia
 abjudicator
-adoniram
+adoniram 1
 adductive
 avick
 aphyllous
