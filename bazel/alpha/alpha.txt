@@ -16668,7 +16668,7 @@ adiaphorous 1
 antihumanism
 alioth
 antimosquito
-ammochryse
+ammochryse 1
 anocithesia
 aberrance
 apertures
