@@ -19717,7 +19717,7 @@ cells
 combinative
 counterrotating
 combinator
-combinatory
+combinatory 1
 combinatorial 1
 combinatorially
 combinators
