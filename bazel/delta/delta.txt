@@ -17712,7 +17712,7 @@ disused
 demipauldron
 discriminable
 durables 1
-dedifferentiation
+dedifferentiation 1
 decanonization
 dubbins
 dicarbonate
