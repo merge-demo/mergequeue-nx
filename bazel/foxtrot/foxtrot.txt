@@ -8521,7 +8521,7 @@ facsimiling
 fetlock
 formols
 fiddledeedee 1
-formosity
+formosity 1
 fidley
 flailing
 firehall
