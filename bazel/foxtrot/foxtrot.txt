@@ -9652,7 +9652,7 @@ fourths
 floyt 1
 freezy
 fubbed
-fromage
+fromage 1
 foredivine
 fletcher
 fregata
