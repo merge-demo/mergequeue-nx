@@ -9131,7 +9131,7 @@ grisounite 1
 gelong
 greenbrier
 gigful
-gracious
+gracious 1
 grinning 1
 gingerberry
 genoveva 1
