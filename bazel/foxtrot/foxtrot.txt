@@ -3972,7 +3972,7 @@ funneled
 farcical 1
 follyproof
 fossil
-footsteps
+footsteps 1
 founders
 focalise
 forfends
