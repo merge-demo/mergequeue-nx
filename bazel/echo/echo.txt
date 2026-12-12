@@ -13998,7 +13998,7 @@ entemple
 extraposition
 electrolytic 1
 extraprofessional
-extrapunitive
+extrapunitive 1
 equinity
 eustacy
 extraregarding
