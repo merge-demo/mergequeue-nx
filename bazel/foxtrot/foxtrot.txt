@@ -7756,7 +7756,7 @@ fidicula
 franciscanism
 fisticuffery 1
 favillous
-flabelliform
+flabelliform 1
 forsaker
 foremasts
 foremean
