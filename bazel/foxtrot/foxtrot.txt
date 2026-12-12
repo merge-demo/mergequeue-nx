@@ -6716,7 +6716,7 @@ felted
 fogless
 frounced
 fogo 1
-frescoists
+frescoists 1
 fighters
 feast
 forelegs
