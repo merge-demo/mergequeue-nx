@@ -11677,7 +11677,7 @@ eyeball
 erept 1
 embracers
 exogenism
-eadish
+eadish 1
 exaggerate
 electrize
 etiotropic
