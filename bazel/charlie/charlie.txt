@@ -18364,7 +18364,7 @@ claypan
 chenevixite
 conterminant
 cognac
-curdier
+curdier 1
 crookeries
 centime
 cognacs
