@@ -540,7 +540,7 @@ damageably
 detonatable
 damaged
 detort
-damageous 1
+damageous 2
 deaccessions
 dovyalis
 deliber
