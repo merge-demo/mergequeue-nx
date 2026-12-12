@@ -24607,7 +24607,7 @@ chiggak
 cypripedium 1
 copingstone
 chaplainry
-copiosity
+copiosity 1
 chanteyman
 copious
 copiousness
