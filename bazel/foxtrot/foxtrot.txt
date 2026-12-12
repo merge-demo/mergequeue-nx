@@ -5077,7 +5077,7 @@ fun
 fuligo
 fundless 1
 fumettes
-frsikets
+frsikets 1
 flagboat
 flareback
 furnishness
