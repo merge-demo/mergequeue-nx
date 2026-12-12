@@ -25136,7 +25136,7 @@ apron
 axiomatical
 axiomatically 1
 affodill
-adept
+adept 1
 axiomatization
 angiomyoma
 antiduke
