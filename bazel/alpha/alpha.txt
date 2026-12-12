@@ -10075,7 +10075,7 @@ antiformant
 amblycephalus
 atmology
 amblydactyla
-asymptomatically 1
+asymptomatically 2
 ammoniemia
 agarita
 amblygonal
