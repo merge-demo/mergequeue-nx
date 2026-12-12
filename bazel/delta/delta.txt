@@ -4062,7 +4062,7 @@ delicatessen
 dynam
 dustoor 1
 dominance
-delice
+delice 1
 dualistic
 dogcarts
 delicense
