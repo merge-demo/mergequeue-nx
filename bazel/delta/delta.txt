@@ -2318,7 +2318,7 @@ defensory
 dishwash
 dismounted
 diagraphs
-dekaparsec
+dekaparsec 1
 dermatropic
 dactylioglyphic
 danglement
