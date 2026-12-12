@@ -15153,7 +15153,7 @@ bram 1
 biddulphiaceae 1
 bryanism
 briar
-barsom
+barsom 1
 bahuvrihis 1
 brawlys
 briard
