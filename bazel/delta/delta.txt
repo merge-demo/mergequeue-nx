@@ -14549,7 +14549,7 @@ degomme
 distill
 divisional
 diachronicness
-durio 1
+durio 2
 divisionary
 duplicately
 disposing
