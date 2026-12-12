@@ -30051,7 +30051,7 @@ cinchonate
 counterparts
 cognising
 croupiers
-croupiest
+croupiest 1
 croupiness
 croupon
 croupous
