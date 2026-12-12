@@ -5820,7 +5820,7 @@ beleaps
 bestorm
 bldg
 bricks
-bellicism
+bellicism 1
 beyonds
 bellicist
 bromometry 1
