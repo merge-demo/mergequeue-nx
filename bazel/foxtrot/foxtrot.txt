@@ -1660,7 +1660,7 @@ fuddledness
 fealty
 fumigates
 forebrace 1
-flacourtiaceous 1
+flacourtiaceous 2
 folksong
 flemer
 forgrow
