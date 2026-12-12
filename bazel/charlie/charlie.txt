@@ -19482,7 +19482,7 @@ crematoririums
 colourifics
 cisterna
 crociary
-corposant
+corposant 1
 colourist
 colourless
 ceruleum
