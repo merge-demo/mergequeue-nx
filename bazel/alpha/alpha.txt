@@ -22839,7 +22839,7 @@ apachite 1
 agamic
 apanaging
 aedilitian
-atmospherically
+atmospherically 1
 atmospherics
 alkalizing
 abscessroot
