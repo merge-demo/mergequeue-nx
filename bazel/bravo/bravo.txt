@@ -17044,7 +17044,7 @@ burt
 bulkhead
 bulkheading
 bulky 1
-bulkier 1
+bulkier 2
 bulkily
 bitterweed
 befavour
