@@ -7564,7 +7564,7 @@ apertion 1
 alcaics
 acrosarca
 ankylorrhinia
-alcaydes
+alcaydes 1
 amoskeag
 abote
 androphorum
