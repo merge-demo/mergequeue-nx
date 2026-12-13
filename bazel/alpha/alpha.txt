@@ -14114,7 +14114,7 @@ amyelencephalic 1
 antemeridian
 anukit
 antemetallic
-anestrus 1
+anestrus 2
 antemillennial
 aurorally
 ambulomancy
