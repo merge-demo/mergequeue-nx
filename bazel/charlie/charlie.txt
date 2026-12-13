@@ -2582,7 +2582,7 @@ candollea
 candolleaceae
 candolleaceous
 carangid
-chlorotrifluoromethane
+chlorotrifluoromethane 1
 catalan
 ceraunograph
 carbona
