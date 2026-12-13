@@ -8540,7 +8540,7 @@ gaufrette 1
 goniatitidae
 gallwort
 gith
-gourmand
+gourmand 1
 grabbling
 generates
 geranomorph
