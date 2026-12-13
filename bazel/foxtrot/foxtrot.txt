@@ -9185,7 +9185,7 @@ filicide
 frenchiness 1
 foolify
 formicaria
-fraena
+fraena 1
 faroff
 frostproofing 2
 fulfulde
