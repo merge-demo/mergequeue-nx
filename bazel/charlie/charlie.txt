@@ -3242,7 +3242,7 @@ capitalizable 1
 cubatures
 coremium 2
 capitalized
-capitalizers
+capitalizers 1
 catecheses
 creophagism
 crackbrain
