@@ -6519,7 +6519,7 @@ bartramiaceae 1
 bactericidin
 buckeyes
 bequests
-beray
+beray 1
 buster
 bushelful
 blenniiformes
