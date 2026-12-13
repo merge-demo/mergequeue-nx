@@ -5700,7 +5700,7 @@ catathymic
 catatony 1
 catatonic 1
 coeloglossum
-countersignal
+countersignal 1
 catawampous
 catawamptiously
 catawampus
