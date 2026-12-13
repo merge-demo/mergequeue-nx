@@ -11260,7 +11260,7 @@ curly
 chlorination
 chlorinator
 chlorines
-chicote
+chicote 1
 counterion
 chlorite
 coenures
