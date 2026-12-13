@@ -2294,7 +2294,7 @@ granulosa
 gynarchy 1
 galante
 gumihan
-gestant
+gestant 1
 grosse
 gripmen
 geological
