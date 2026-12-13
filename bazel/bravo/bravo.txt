@@ -11608,7 +11608,7 @@ brachyural
 biunivocal 1
 barche 1
 boarspear 1
-balloter 1
+balloter 2
 burns 1
 bevels
 bacauan
