@@ -12951,7 +12951,7 @@ endotherm
 epistemophilia 1
 ecologist
 entotic
-epitonion
+epitonion 1
 empurple
 enchafe
 enhardy
