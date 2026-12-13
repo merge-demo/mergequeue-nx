@@ -18571,7 +18571,7 @@ alforge 1
 arcacea
 aspergation
 annulated
-andria
+andria 1
 arcadias
 assalto 1
 aulos
