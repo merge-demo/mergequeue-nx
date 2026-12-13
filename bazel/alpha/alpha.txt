@@ -21609,7 +21609,7 @@ applicability
 aspredo
 antirickets
 akasha
-asprout 1
+asprout 2
 antihierarchist
 antu
 anamniote
