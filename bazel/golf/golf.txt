@@ -3234,7 +3234,7 @@ gap
 ghosty
 gilgul
 goldenwing
-galoot 1
+galoot 2
 greatish
 getatability
 gally
