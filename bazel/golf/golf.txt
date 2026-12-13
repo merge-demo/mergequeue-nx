@@ -10150,7 +10150,7 @@ gasohol
 grazers
 giddyish
 gal
-gloried 1
+gloried 2
 glideness
 guardianly
 git
