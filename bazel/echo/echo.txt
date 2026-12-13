@@ -1465,7 +1465,7 @@ ergonomic 1
 ethiopian
 epanorthotic
 emunct
-exenteritis
+exenteritis 1
 epipleural
 envelop
 enfarce
