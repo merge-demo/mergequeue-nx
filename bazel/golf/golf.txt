@@ -2831,7 +2831,7 @@ gypseian 1
 geraniales
 gentlemouthed
 galactorrhea
-glace
+glace 1
 gentler
 guenon
 gutnish 1
