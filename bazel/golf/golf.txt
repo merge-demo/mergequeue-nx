@@ -5089,7 +5089,7 @@ galloping
 glassiness
 glasslikeness
 goosefoots
-garrya 1
+garrya 2
 gilled
 gypper
 griffins
