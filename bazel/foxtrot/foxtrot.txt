@@ -9689,7 +9689,7 @@ feaking
 fruitgrower
 freith
 furcellaria 1
-foamingly
+foamingly 1
 feoffor
 faying
 foeship
