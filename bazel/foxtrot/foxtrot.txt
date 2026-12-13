@@ -10085,7 +10085,7 @@ finalizations
 fennec 1
 functions
 fondant 1
-fritz
+fritz 1
 furnisher
 foozling
 farmhands
