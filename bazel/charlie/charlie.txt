@@ -26985,7 +26985,7 @@ counteropposite 1
 chiococcine
 copen
 counterorder
-counterpace
+counterpace 1
 cranium
 concordist
 counterpane
