@@ -9508,7 +9508,7 @@ gins
 gyving 1
 gyroscope
 groupwise
-garvey
+garvey 1
 glenn
 generalizer
 gloving
