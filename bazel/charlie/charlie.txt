@@ -20273,7 +20273,7 @@ communalize
 ceratoglossus
 communalizer
 carbophilous
-copters
+copters 1
 chorographies 1
 communed
 communer
