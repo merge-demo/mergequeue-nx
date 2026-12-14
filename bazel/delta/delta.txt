@@ -10199,7 +10199,7 @@ doven
 dings
 despises 1
 dzeron 1
-depopularize
+depopularize 1
 dismortgage
 dining
 discoplacental
