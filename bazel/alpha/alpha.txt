@@ -459,7 +459,7 @@ anklebone 1
 antimodernly
 alchemised
 abipon
-abir
+abir 1
 aberia
 azadirachta
 americanizes
