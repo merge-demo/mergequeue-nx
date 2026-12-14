@@ -4504,7 +4504,7 @@ counts
 comales
 carminette
 corvetto
-controvertibly
+controvertibly 1
 carmot
 carn
 carnacian
