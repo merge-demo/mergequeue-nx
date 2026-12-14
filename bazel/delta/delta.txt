@@ -14832,7 +14832,7 @@ distributive
 diallage
 doctorless 1
 diffusibly
-dimissorial
+dimissorial 1
 disorderly
 doctress
 due 1
