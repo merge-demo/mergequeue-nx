@@ -9650,7 +9650,7 @@ fathers
 flocculous
 fourths
 floyt 1
-freezy
+freezy 1
 fubbed
 fromage
 foredivine
