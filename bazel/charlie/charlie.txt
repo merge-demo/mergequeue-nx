@@ -10106,7 +10106,7 @@ consanguinities
 chetvert
 centrifugalise
 crazies
-cyrtosis
+cyrtosis 1
 coauthorship
 chevachee
 chevage
