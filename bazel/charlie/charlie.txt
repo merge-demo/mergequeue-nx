@@ -16687,7 +16687,7 @@ clothesyard
 codesign
 clamberer
 cirrus
-clotheslines
+clotheslines 1
 clothesman 1
 crypts
 cheerful
