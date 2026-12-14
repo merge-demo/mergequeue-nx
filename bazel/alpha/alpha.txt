@@ -17852,7 +17852,7 @@ acleistous
 atrede
 aside
 apolistan 1
-aptal
+aptal 1
 adieus
 argued
 appreciativeness
