@@ -8938,7 +8938,7 @@ catholicizing 1
 chareter
 charette 1
 censers
-chemisms
+chemisms 1
 chargable
 combmaker
 charge
