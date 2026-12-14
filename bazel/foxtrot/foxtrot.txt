@@ -1762,7 +1762,7 @@ featheriness 1
 frogface 1
 foreslack
 forsterite
-farfet
+farfet 1
 farsalah
 frize 1
 forlorn
