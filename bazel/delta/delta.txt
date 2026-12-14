@@ -4929,7 +4929,7 @@ depositum 1
 demonstrations
 doctrinary
 derotreme 1
-decrescence
+decrescence 1
 daktylon
 duskily
 demophilism
