@@ -11926,7 +11926,7 @@ cerites
 cohanim
 cruces
 cosmochemistry
-choreoid
+choreoid 1
 crocidolite
 chorepiscopal
 chorepiscope
