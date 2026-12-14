@@ -7640,7 +7640,7 @@ factitiousness 1
 foreorlop
 flimsilyst 1
 flips 1
-flustroid
+flustroid 1
 forefinger
 figary
 fixed 1
