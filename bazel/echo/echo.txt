@@ -1681,7 +1681,7 @@ estraying
 electromotograph
 entarthrotic 1
 eyeberry
-envassal
+envassal 1
 essentialist
 electrothermancy
 ellan
