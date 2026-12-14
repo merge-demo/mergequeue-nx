@@ -21629,7 +21629,7 @@ alkalizes 1
 acetometrically
 anisomerous
 assayable 1
-afterpotential
+afterpotential 1
 argyroneta
 assayed
 aphonous
