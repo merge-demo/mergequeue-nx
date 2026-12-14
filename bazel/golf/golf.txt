@@ -6272,7 +6272,7 @@ gentle
 gulpin
 gynandrarchic
 galoch
-gospelly 1
+gospelly 2
 gainable
 gobble
 gowpen
