@@ -7062,7 +7062,7 @@ batara
 barracks
 bannerette
 briquetting
-bespeak
+bespeak 1
 bodyless
 biggings
 bimorphs
