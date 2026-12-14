@@ -8951,7 +8951,7 @@ anticoagulan
 actiniaria
 adlerian
 allopathically 1
-affrightingly
+affrightingly 1
 allopathist
 audited
 araceae
