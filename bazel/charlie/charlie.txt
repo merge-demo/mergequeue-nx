@@ -11749,7 +11749,7 @@ chondrodystrophy
 chondrodystrophia
 chondroditic
 couthest
-connubiate
+connubiate 1
 chondrofibroma
 campaigned
 chondrogen
