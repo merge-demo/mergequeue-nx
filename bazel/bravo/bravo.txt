@@ -3578,7 +3578,7 @@ banker
 befathered
 boozer
 bathoflore 1
-bibliomaniacal
+bibliomaniacal 1
 batholithic
 balaamite
 butchers
