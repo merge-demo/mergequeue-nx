@@ -7718,7 +7718,7 @@ displaceable 1
 devility
 deprotestantize
 daurna
-devilize
+devilize 1
 delative
 diverged
 devilkins
