@@ -9581,7 +9581,7 @@ cheecha
 ciceronism 1
 cheechaco
 corrodent
-coutumier
+coutumier 1
 cheeful
 chanfrin
 cheefuller
