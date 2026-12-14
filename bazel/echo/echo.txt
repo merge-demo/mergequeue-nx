@@ -5906,7 +5906,7 @@ epidendral 1
 exsiccate
 engrossedly
 engrosser
-endocarditic
+endocarditic 1
 eubacteriales
 essayers
 echoer
