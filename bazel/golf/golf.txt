@@ -4485,7 +4485,7 @@ gugu
 galtonian
 gypsyfy
 generically 1
-granules
+granules 1
 gristles
 geophytes
 guacimo
