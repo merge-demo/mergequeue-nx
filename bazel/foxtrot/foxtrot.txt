@@ -2869,7 +2869,7 @@ fameflower
 fettered
 frowstiness
 foozle 1
-flouter
+flouter 1
 flatlets
 forestair
 fibrillose
