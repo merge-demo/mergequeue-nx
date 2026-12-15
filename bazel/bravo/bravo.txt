@@ -2482,7 +2482,7 @@ bargainable
 buckraming 1
 billbugs
 bucchero
-bargaining
+bargaining 1
 beechwoods
 burian
 bhut
