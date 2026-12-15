@@ -14441,7 +14441,7 @@ diverters
 disillusionized
 defaulter
 disjointing 1
-duopolist
+duopolist 1
 denies
 dindymene
 divertibility
