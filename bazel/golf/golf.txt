@@ -1172,7 +1172,7 @@ grogs 1
 graftdom
 grift
 groatsworth
-glyptographer
+glyptographer 1
 gasthaus 1
 gamolepis
 guidingly
