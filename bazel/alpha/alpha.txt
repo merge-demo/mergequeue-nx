@@ -16428,7 +16428,7 @@ antonomastical
 aminopurine
 aerodontia 1
 appendixing
-antonomastically
+antonomastically 1
 antiracially
 armrests
 archiheretical
