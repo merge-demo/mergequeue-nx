@@ -226,7 +226,7 @@ fruitworm
 feverroot
 fluorotype
 faculous 1
-firelock
+firelock 1
 filibranch
 fermenting
 facultatively
