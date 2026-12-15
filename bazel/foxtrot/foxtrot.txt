@@ -2198,7 +2198,7 @@ fastidiosity
 felwort 1
 fathearted
 faciobrachial
-fairsome
+fairsome 1
 forestery
 feme
 femorotibial
