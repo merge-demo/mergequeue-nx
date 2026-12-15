@@ -3677,7 +3677,7 @@ embryogenesis
 eunomy
 extravert
 encolpion
-exomion 1
+exomion 2
 excogitates
 engarment
 emaciated
