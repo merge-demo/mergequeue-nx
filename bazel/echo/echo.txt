@@ -9723,7 +9723,7 @@ embryol
 escopette
 external
 epicoelar 1
-extraterritorial
+extraterritorial 1
 ethylhydrocupreine 1
 essedones 1
 eisoptrophobia
