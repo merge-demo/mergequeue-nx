@@ -6019,7 +6019,7 @@ endotheliulia
 enjoiners 1
 extravillar
 estafa
-exigence
+exigence 1
 electrodesiccate
 electricalness
 embolomerism
