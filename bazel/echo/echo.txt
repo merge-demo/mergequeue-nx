@@ -13546,7 +13546,7 @@ erato
 epexegetic
 engl 1
 esociform
-evildoer
+evildoer 1
 exserted
 empanoply
 embroidery
