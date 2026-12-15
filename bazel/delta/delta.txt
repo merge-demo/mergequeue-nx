@@ -12259,7 +12259,7 @@ deking
 delphinine
 ditone
 disgavelling
-deorsumvergence
+deorsumvergence 1
 damndest
 deresinate
 disposed
