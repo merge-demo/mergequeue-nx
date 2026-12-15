@@ -3226,7 +3226,7 @@ gloppen
 grammies
 geraniums
 gebur
-galoping
+galoping 1
 giron 1
 gluttons
 girtonian
