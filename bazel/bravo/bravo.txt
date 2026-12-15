@@ -8017,7 +8017,7 @@ bidder
 bullescene 1
 biconic
 biconically
-biconnected
+biconnected 1
 boildown
 bayberry
 butcherous
