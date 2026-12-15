@@ -15670,7 +15670,7 @@ botulismus
 blastomycetes
 bewildered 1
 burr 1
-bedog
+bedog 1
 beholder
 braggiest
 bepuzzlement
