@@ -5411,7 +5411,7 @@ fleabiting
 fledgeling
 fiendhead
 foxfinger 1
-fetis
+fetis 1
 fragmentize 1
 forbled
 foremade
