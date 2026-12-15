@@ -5188,7 +5188,7 @@ denigrates
 dipolarize 1
 denigrator
 dietine 1
-desulphurizing
+desulphurizing 1
 dumbfounded
 denyingly
 denim
