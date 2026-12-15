@@ -614,7 +614,7 @@ abodes
 aboideau 1
 aboil
 aahed
-assumedly
+assumedly 1
 allegories
 accommodation
 accountment
