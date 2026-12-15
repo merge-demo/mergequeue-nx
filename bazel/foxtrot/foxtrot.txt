@@ -9861,7 +9861,7 @@ fricando
 fakement
 feminize
 funge 1
-feria
+feria 1
 fundatorial
 flavanthrone
 fogeys
