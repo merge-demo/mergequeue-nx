@@ -11452,7 +11452,7 @@ evetide
 extirpating
 encipherment
 ethanim
-elucidation 1
+elucidation 2
 engraving
 evocated
 ectonephridium
