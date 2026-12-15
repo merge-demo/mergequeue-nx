@@ -8369,7 +8369,7 @@ dialypetalous
 diplumbic
 dichotomization
 dialysability
-diastolic
+diastolic 1
 dimerizing
 dermamycosis 1
 diminutal
