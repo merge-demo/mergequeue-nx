@@ -11856,7 +11856,7 @@ deplumed
 donatively
 domineered
 dbl
-dissociableness
+dissociableness 1
 discurtain
 discusses
 discussion
