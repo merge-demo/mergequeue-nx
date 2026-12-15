@@ -12598,7 +12598,7 @@ depilous
 disheaven 1
 dimyary
 depersonize
-disinters
+disinters 1
 deditician
 deodorants
 defoamers
