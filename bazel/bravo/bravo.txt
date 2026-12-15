@@ -14349,7 +14349,7 @@ bluey 1
 braided
 bovoid
 binomen
-burstones
+burstones 1
 bizone
 braidist 1
 braids
