@@ -6417,7 +6417,7 @@ benzoquinoxaline
 balau 1
 benzosulfimide
 biophysiologist
-barbaresque
+barbaresque 1
 benzosulphimide
 barricaders
 botanises
