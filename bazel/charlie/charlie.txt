@@ -30203,7 +30203,7 @@ cyclize 1
 crud
 canful
 crudded
-convivialize
+convivialize 1
 carree
 crudely
 coregonus
