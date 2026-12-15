@@ -5230,7 +5230,7 @@ flavescent
 funguses
 flews
 farse 1
-fulfil
+fulfil 1
 fourling
 fleas
 fluxroot
