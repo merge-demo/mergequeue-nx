@@ -11434,7 +11434,7 @@ fortunetell
 fallibleness
 formfeed 1
 frizers
-frigidarium
+frigidarium 1
 firebase
 fiducially
 fluviose 1
