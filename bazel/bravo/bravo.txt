@@ -3166,7 +3166,7 @@ bilabial 1
 baptisin
 bataleur
 bashmuric
-biperforate
+biperforate 1
 branchiomerism
 barbecue
 busine
