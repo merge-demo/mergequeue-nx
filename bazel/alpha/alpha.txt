@@ -21345,7 +21345,7 @@ asymtotic
 antichristianity
 angeyok
 artwork
-adaptometer
+adaptometer 1
 asynchronism
 asynchronisms
 antichurchian
