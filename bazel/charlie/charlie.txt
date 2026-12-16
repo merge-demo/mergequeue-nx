@@ -28763,7 +28763,7 @@ catenary
 cres
 cresc
 comparativeness 1
-cordelier
+cordelier 1
 crescendo
 crescendoing
 crescendos
