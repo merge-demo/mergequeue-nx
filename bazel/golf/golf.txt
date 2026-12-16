@@ -7248,7 +7248,7 @@ gelatinisation
 goriness
 galvanometrically
 germanocentric
-getah
+getah 1
 gangion
 garlicmonger
 governorate
