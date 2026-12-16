@@ -4301,7 +4301,7 @@ dernful
 disannexation 1
 demasculinise
 divisors
-deadening
+deadening 1
 dermophytic
 dem 1
 demagnetisation
