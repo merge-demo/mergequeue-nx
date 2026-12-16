@@ -18308,7 +18308,7 @@ cretification
 cogencies
 cogener
 contratulations
-cogent
+cogent 1
 centena 1
 canangium
 cleansed
