@@ -12557,7 +12557,7 @@ chronicled
 clattertrap
 chronicling
 chronicon
-chronics
+chronics 1
 craddy 1
 chronique
 contingency
