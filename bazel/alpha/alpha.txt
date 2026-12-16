@@ -562,7 +562,7 @@ acquit
 asperifoliate
 aventurine
 agla
-astatically
+astatically 1
 amens
 accompaniments
 ablutionary
