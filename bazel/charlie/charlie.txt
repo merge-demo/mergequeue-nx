@@ -28194,7 +28194,7 @@ crannage
 caesar 1
 crannel
 crannequin
-crannia 1
+crannia 2
 colliquefaction
 crannied
 crannies
