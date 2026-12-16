@@ -14063,7 +14063,7 @@ antecolic
 antecornu
 antecourt
 antecubital
-antecurvature
+antecurvature 1
 afshah
 abdiel
 anted
