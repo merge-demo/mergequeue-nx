@@ -2723,7 +2723,7 @@ entosphenoid 1
 electrotypy 1
 enolase 1
 earwigged
-eightyfold
+eightyfold 1
 esquamulose
 evaporated
 electrovalent
