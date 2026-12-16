@@ -4774,7 +4774,7 @@ aftermath 1
 asterionella
 acarology
 anaretic
-antihum
+antihum 1
 aorists
 aeriality
 angiasthenia
