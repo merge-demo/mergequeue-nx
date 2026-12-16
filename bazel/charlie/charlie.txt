@@ -51,7 +51,7 @@ cabanas
 cabane
 coreign
 cabaret
-cabasa
+cabasa 1
 corder
 cabbage
 chuffily
