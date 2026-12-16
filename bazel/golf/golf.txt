@@ -154,7 +154,7 @@ galactosyl
 galvanosurgery
 gybe 1
 glacialize 1
-graphorrhea 1
+graphorrhea 2
 guesthouse
 gingerroot
 guaiaretic
