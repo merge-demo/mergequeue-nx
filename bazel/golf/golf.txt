@@ -10035,7 +10035,7 @@ gastronomes
 gleans
 gazebos
 glaistig 1
-gammation
+gammation 1
 gargoyles
 greasing 2
 granitoidal
