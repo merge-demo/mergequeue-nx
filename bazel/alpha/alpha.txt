@@ -21677,7 +21677,7 @@ antimissioner
 astrospectroscopic
 antiquer 1
 assaulter
-attainably
+attainably 1
 aldolases
 archibald
 assausive
