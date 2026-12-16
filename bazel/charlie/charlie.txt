@@ -20261,7 +20261,7 @@ communal
 chapman
 coccineous 1
 chitin
-cliona
+cliona 1
 communalise
 communalism
 communalistic
