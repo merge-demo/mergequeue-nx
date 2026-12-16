@@ -2912,7 +2912,7 @@ gerontocracy 1
 gigots 1
 glycollic
 glints 1
-gallipots
+gallipots 1
 glittering
 gledes
 gonocyte
