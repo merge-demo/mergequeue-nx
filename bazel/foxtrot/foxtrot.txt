@@ -9997,7 +9997,7 @@ flexitime
 finicky
 fopped 1
 flenching
-frypans
+frypans 1
 frillily
 falderal
 felid
