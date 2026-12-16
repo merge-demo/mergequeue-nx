@@ -1328,7 +1328,7 @@ genies
 gieing
 gazaboes
 garroter 1
-gary
+gary 1
 groundling 1
 gristbite
 gignate
