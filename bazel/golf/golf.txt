@@ -484,7 +484,7 @@ gipsies
 glozingly
 garroting
 galericulate 1
-gynandromorphy
+gynandromorphy 1
 germing
 gess
 gadding
