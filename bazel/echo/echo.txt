@@ -148,7 +148,7 @@ entrept
 empight
 expurgations 1
 etymons
-examining
+examining 1
 enchylema
 enzygotic
 earthkin
