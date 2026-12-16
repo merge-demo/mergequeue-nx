@@ -5124,7 +5124,7 @@ aestivates
 azotite
 admonisher
 accosting 1
-acquainting
+acquainting 1
 amenia
 arrantly 1
 aestivating
