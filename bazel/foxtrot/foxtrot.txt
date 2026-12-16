@@ -6226,7 +6226,7 @@ fatlings
 fargoing
 floccules
 focusable
-fascinative 1
+fascinative 2
 formwork
 fermentitious
 foundationary
