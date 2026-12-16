@@ -131,7 +131,7 @@ gersum 1
 glacises
 granulize 1
 gageable
-guerdonable
+guerdonable 1
 geryonid
 guelf
 gadwalls
