@@ -13247,7 +13247,7 @@ ephebeum 1
 envisioned
 explicably 1
 explosionist
-expensive
+expensive 1
 explicanda
 enneacontahedral
 explicate
