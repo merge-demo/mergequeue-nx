@@ -11217,7 +11217,7 @@ iszmbx
 isznvysk 1
 iszpd
 iszqeeg
-iszqgvs
+iszqgvs 1
 iszrfzmoowk
 iszrquzogfu
 isztrivkiy
