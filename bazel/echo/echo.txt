@@ -1094,7 +1094,7 @@ edificatory
 epimerize 1
 elliptic
 edificed
-enlightens
+enlightens 1
 essayish
 edifying
 ectoblastic
