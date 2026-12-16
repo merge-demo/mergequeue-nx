@@ -11517,7 +11517,7 @@ embryoma
 evincible
 ectopterygoid
 elegancies
-epicurean 1
+epicurean 2
 elastometer
 emcee
 enforced
