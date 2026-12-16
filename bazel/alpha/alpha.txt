@@ -24576,7 +24576,7 @@ anchietine
 agedly
 aimable
 argentamine
-availabilities
+availabilities 1
 aciliate
 arthrodynia
 antineutrality 1
