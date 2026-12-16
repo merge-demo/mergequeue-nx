@@ -5105,7 +5105,7 @@ emotiovascular
 endocarpal 1
 egma
 extramarital
-egoistical
+egoistical 1
 endoceratidae
 extraneously
 endocervical
