@@ -23757,7 +23757,7 @@ amyotrophy 1
 ausforming
 arrent
 auslaute
-auspex
+auspex 1
 approvability
 associational
 anisopodous
