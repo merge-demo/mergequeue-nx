@@ -6134,7 +6134,7 @@ gustoes
 gnathostome
 gjetosts
 gallivants
-gammarus
+gammarus 1
 gnosis 1
 galenist 1
 glaserian 1
