@@ -9061,7 +9061,7 @@ frasco
 foxbane
 foxberry 1
 falcular 1
-fribbleism
+fribbleism 1
 fractionation
 forenent
 folding
