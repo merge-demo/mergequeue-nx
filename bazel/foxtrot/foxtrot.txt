@@ -9313,7 +9313,7 @@ filmstrip
 furlough
 flushest
 fantasies 1
-footrest
+footrest 1
 finnicky
 fatback
 formicicide
