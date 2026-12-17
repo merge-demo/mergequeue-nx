@@ -10252,7 +10252,7 @@ eo
 exactingly 1
 eudorina
 epicurish
-estafet
+estafet 1
 evectic
 economical
 ethyne
