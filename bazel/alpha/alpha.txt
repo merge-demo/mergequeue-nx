@@ -47,7 +47,7 @@ autopsist
 accessorily
 absorbancy
 aquativeness
-astrakhan
+astrakhan 1
 alcyone
 achira
 allusively
