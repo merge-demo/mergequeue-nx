@@ -1482,7 +1482,7 @@ frizzes
 flunkyhood
 floatability 1
 fungillus
-faucre
+faucre 1
 faultiest
 fishmeal
 fairgoer
