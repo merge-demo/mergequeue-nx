@@ -12767,7 +12767,7 @@ anileness 1
 achordate
 angiocarpic
 angiocarpous
-anaunter
+anaunter 1
 aubergine
 angiodermatitis 1
 angiodiascopy
