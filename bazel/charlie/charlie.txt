@@ -21536,7 +21536,7 @@ concubinate
 chatelaine
 carpenteria
 conchinine
-concubine
+concubine 1
 chasteningly
 concubines
 cottonless 1
