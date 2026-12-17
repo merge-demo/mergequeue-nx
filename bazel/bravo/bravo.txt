@@ -9832,7 +9832,7 @@ bebleed
 brail
 bathyl
 bitheism 1
-beaten
+beaten 1
 blendes
 bullnecked
 blandest
