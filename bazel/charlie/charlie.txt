@@ -29327,7 +29327,7 @@ cadouk
 concelebrated
 craggedly 1
 cryptographal
-certiorating
+certiorating 1
 cryptoheresy
 cryptoheretic
 cryptolite
