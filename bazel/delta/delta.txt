@@ -17063,7 +17063,7 @@ dribbles
 dosers
 disthroning 1
 divisory
-diaconus
+diaconus 1
 dismally
 diclinies
 diaplexus
