@@ -10138,7 +10138,7 @@ displease
 dismember 1
 daniele
 decertification 1
-dawson
+dawson 1
 disaffiliations
 dynes
 desentimentalize
