@@ -9373,7 +9373,7 @@ frankish
 functionary 1
 fummle
 fastenings 1
-fowk
+fowk 1
 frails
 franklinic
 fisheater
