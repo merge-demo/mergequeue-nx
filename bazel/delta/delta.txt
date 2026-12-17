@@ -8374,7 +8374,7 @@ dimerizing
 dermamycosis 1
 diminutal
 deplanes
-dialysable
+dialysable 1
 dorobo
 dahabiahs
 deaconess
