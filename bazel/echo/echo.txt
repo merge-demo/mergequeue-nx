@@ -685,7 +685,7 @@ emasculative
 eclosions 1
 ethel
 engaging
-excursionism
+excursionism 1
 enumerative 1
 ebriated 1
 esteros
