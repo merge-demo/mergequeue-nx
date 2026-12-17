@@ -4541,7 +4541,7 @@ gumwoods
 gills
 graminiform
 gerbille
-gigantomachia 1
+gigantomachia 2
 gawp
 gmelinite
 gingering
