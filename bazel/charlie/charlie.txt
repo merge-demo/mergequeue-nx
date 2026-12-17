@@ -19229,7 +19229,7 @@ copolymerous 1
 cooperating
 colmars
 cisandine
-colmose
+colmose 1
 colocate
 chiquest
 colocated
