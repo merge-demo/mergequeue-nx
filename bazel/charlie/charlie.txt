@@ -26374,7 +26374,7 @@ cans
 coteen
 cotele
 curlers
-cotemporanean 1
+cotemporanean 2
 cotemporaneously
 cotemporaries
 clubbable
