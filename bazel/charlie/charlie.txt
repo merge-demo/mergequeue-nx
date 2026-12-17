@@ -19340,7 +19340,7 @@ coloptosis
 colopuncture
 coloquintid 1
 craniotabes
-carousing
+carousing 1
 cerotic
 checkstone
 color
