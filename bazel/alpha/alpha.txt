@@ -878,7 +878,7 @@ allure
 absinthiated
 anniellidae 1
 astray
-antlered
+antlered 1
 anthropodus
 absinthiin
 avianizes
