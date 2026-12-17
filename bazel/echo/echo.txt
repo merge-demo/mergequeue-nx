@@ -5284,7 +5284,7 @@ errorist
 exudatory 1
 endoradiosonde
 extract 1
-exfiguration
+exfiguration 1
 embryotrophy
 espinillo
 etaerio
