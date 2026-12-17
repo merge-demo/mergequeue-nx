@@ -19388,7 +19388,7 @@ atheistical 1
 anchoretical
 administratrix
 amuser
-argentan
+argentan 1
 axisymmetry
 aerobacter
 autochrome
