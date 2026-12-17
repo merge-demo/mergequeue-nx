@@ -13375,7 +13375,7 @@ benjamite 1
 bothriocephalus
 brosimum
 becut
-bothrium
+bothrium 1
 bothrodendron
 bromothymol
 blackcap
