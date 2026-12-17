@@ -150,7 +150,7 @@ expurgations 1
 etymons
 examining
 enchylema
-enzygotic
+enzygotic 1
 earthkin
 emargination
 envoys
