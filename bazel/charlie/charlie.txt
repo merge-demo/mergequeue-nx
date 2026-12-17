@@ -22566,7 +22566,7 @@ connaturalize
 chg
 cosech
 connaturalness 1
-connature 1
+connature 2
 calumniatory
 connaught
 connectable
