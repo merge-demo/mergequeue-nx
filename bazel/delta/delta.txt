@@ -9931,7 +9931,7 @@ dimyaria
 downwardness
 dimidiate 1
 dispart
-deodorizers
+deodorizers 1
 dissonancy
 dimidiation
 dissinew
