@@ -3751,7 +3751,7 @@ chromized
 croceines
 cryoprotective 1
 carbamate
-carbamic
+carbamic 1
 carbamide
 cooperationist
 copunctal
