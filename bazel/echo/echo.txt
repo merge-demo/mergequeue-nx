@@ -4546,7 +4546,7 @@ encephalophyma
 ethynylation
 entoptoscope
 emigrationist 1
-encephalos
+encephalos 1
 encapsulated
 empales
 encephalospinal
