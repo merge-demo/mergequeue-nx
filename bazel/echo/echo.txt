@@ -6249,7 +6249,7 @@ epitapher
 eradiation 1
 enostosis
 elisions
-erugatory
+erugatory 1
 espresso
 enoughs
 editorialize
