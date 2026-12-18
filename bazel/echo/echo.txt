@@ -4332,7 +4332,7 @@ elytroclasia 1
 expulsive
 expansibleness
 enactor
-epigrammatize
+epigrammatize 1
 entoproct
 echoed
 eloquence
