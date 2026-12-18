@@ -1055,7 +1055,7 @@ fringillidae
 foraging
 fogas
 fastigiately 1
-faro
+faro 1
 fluoridization 1
 floriken
 floter
