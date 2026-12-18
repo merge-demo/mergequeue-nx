@@ -2965,7 +2965,7 @@ elicitors 1
 eloined 1
 endonuclear
 elicits
-engagee
+engagee 1
 equaeval 1
 epihydrinic
 emaciate
