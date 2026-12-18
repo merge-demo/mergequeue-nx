@@ -2553,7 +2553,7 @@ forewarningly
 forequarter
 finlandization
 fluvicoline 1
-fleerer
+fleerer 1
 flimp
 ferricyanide
 ferrihydrocyanic
