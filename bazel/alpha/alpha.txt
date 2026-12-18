@@ -12184,7 +12184,7 @@ analysable
 anerethisia
 amphibali
 aegyptilla
-antiflash 1
+antiflash 2
 anaunters
 aggressive
 ablaut
