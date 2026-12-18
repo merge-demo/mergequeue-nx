@@ -11499,7 +11499,7 @@ furzeling
 furzy
 fastest 1
 flammable
-flouncy
+flouncy 1
 fluently
 fusariose
 fanfold
