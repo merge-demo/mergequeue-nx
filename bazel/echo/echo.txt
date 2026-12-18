@@ -9494,7 +9494,7 @@ enarch
 escout
 enstore 1
 equipondious 1
-escry
+escry 1
 escribientes
 escrime
 eschatologically
