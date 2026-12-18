@@ -10619,7 +10619,7 @@ circumspection
 cashbook 1
 chylopoetic
 chylopoiesis
-chilopsis
+chilopsis 1
 coagulum
 chilostomatous
 chylous
