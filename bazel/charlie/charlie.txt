@@ -25629,7 +25629,7 @@ cecity
 corpsy
 cleverness
 corpsman
-corpulences 1
+corpulences 2
 coprah
 corpulencies
 consolamentum
