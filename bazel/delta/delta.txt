@@ -10417,7 +10417,7 @@ dipartition
 dominicks
 dekkos 1
 demersion
-dictyostelic
+dictyostelic 1
 dipcoat
 disreputable
 dipetto
