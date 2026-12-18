@@ -6117,7 +6117,7 @@ girja
 gigliato 1
 gardinol
 gallimaufry 3
-gyrous
+gyrous 1
 gurniad
 genuflections
 gliosis
