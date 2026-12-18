@@ -368,7 +368,7 @@ excentral
 eyestone
 erethistic
 eeler
-enthroned 1
+enthroned 2
 eavesdropping
 encyclopedism
 eightvos
