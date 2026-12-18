@@ -11383,7 +11383,7 @@ drisk
 decretorily
 disciple
 depicter 2
-dispress
+dispress 1
 drawl
 disciplinable
 dishfuls
