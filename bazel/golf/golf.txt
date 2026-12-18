@@ -3610,7 +3610,7 @@ gananciales
 gantries
 glack
 gawkiness 1
-galleriidae
+galleriidae 1
 glovers
 galactoid
 goetae
