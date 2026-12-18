@@ -1005,7 +1005,7 @@ gabgab
 generously 1
 glissette
 glossed
-gordunite
+gordunite 1
 ganga
 gangamopteris
 givers
