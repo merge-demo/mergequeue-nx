@@ -4946,7 +4946,7 @@ beehive 1
 boatel
 bandy
 beek
-balkers
+balkers 1
 bioclimatologies
 beekeepers
 beekeeping
