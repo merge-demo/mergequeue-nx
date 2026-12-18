@@ -6780,7 +6780,7 @@ detestably
 diathermic 1
 desilvers
 demultiplex
-demoniacal
+demoniacal 1
 daeva
 drafts
 detachments
