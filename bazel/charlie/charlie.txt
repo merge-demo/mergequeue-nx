@@ -4209,7 +4209,7 @@ chapbooks
 cardo
 cardona 1
 colorum
-cardoon
+cardoon 1
 cardoons
 cardophagus
 clearwing
