@@ -10934,7 +10934,7 @@ floorage
 fadridden
 fack 1
 francs
-fulminurate
+fulminurate 1
 fulness
 fess
 fulnesses 1
