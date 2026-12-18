@@ -21483,7 +21483,7 @@ cardiophobia
 concordances
 cantalas
 concordancy 1
-concordant
+concordant 1
 carpidium
 cankerworm
 concordantly
