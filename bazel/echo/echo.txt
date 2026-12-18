@@ -3179,7 +3179,7 @@ euphenics 1
 elongation 1
 edict
 extortionists 1
-epiplastral
+epiplastral 1
 exhaustiveness
 eom
 emmarble
