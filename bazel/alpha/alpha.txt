@@ -2832,7 +2832,7 @@ areometer
 arianrhod 1
 acromiohumeral
 accrete
-actuals
+actuals 1
 adinida
 acromphalus
 acronic
