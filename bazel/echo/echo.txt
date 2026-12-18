@@ -6739,7 +6739,7 @@ exstill
 entete 1
 eurytherm
 epistrophy
-etherate
+etherate 1
 enthelminthic
 exungulate
 effume
