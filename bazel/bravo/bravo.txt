@@ -12514,7 +12514,7 @@ bonewort
 barbellulae
 backdoor 1
 blazed
-bonfires
+bonfires 1
 benchy
 bongoes
 bongoist
