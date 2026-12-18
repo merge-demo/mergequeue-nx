@@ -9946,7 +9946,7 @@ exoccipital
 electrogenetic
 episodal 1
 epididymitis
-esophagoptosis
+esophagoptosis 1
 estreat
 excogitable
 estrangelo
