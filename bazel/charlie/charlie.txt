@@ -29506,7 +29506,7 @@ continental
 culpatory
 crystallometric
 crystallose 1
-checkerboard
+checkerboard 1
 coevality
 crystallurgy
 ceruminiferous
