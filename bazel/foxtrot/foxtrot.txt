@@ -3971,7 +3971,7 @@ foreshown
 funneled
 farcical 1
 follyproof
-fossil
+fossil 1
 footsteps
 founders
 focalise
