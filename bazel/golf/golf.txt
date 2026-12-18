@@ -4221,7 +4221,7 @@ gimpier
 guidable 1
 galactolytic
 gippers
-gliosa 1
+gliosa 2
 greenovite
 gigantosaurus
 gonidiose
