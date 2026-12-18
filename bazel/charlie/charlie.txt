@@ -24429,7 +24429,7 @@ cilioscleral 1
 cooperatives
 coopered
 cooperia
-cooperies
+cooperies 1
 coopering 1
 checksummed
 caroli
