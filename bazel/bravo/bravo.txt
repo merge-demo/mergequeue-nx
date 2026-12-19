@@ -13692,7 +13692,7 @@ brashly
 bridged
 barwin
 bullcart
-bindery 1
+bindery 2
 besmottered 1
 bushes
 boskages
