@@ -10545,7 +10545,7 @@ australopithecinae
 anagrammatize
 amids
 apolarity
-aphids
+aphids 1
 ascaris
 anotia
 amidulin
