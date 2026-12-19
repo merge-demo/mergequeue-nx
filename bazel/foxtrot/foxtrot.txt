@@ -1118,7 +1118,7 @@ frizzling
 farthing
 foresay
 fluffing 1
-feverishness
+feverishness 1
 fractional
 fibrillary
 filiates
