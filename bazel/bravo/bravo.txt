@@ -10053,7 +10053,7 @@ bellpulls
 backfired
 bugbanes
 backwatered 1
-bizygomatic
+bizygomatic 1
 boarhound
 bokos
 basidiolichen
