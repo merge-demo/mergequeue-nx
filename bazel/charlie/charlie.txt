@@ -14569,7 +14569,7 @@ curtailment
 cryptorchid
 catholicism 1
 cystidium
-candescent
+candescent 1
 cenobite
 cyath
 cystiform
