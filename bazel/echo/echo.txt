@@ -12282,7 +12282,7 @@ everlasting
 eggplant 1
 enfoul
 exemplificator
-egypt
+egypt 1
 exemplified
 extradites 1
 ellagitannin
