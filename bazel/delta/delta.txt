@@ -7624,7 +7624,7 @@ deoxygenating 1
 degaussed
 disbursements
 doctrinally
-diathermaneity
+diathermaneity 1
 devel
 disassembling
 develing
