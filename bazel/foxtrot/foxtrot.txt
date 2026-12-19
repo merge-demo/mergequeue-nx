@@ -7641,7 +7641,7 @@ foreorlop
 flimsilyst 1
 flips 1
 flustroid 1
-forefinger
+forefinger 1
 figary
 fixed 1
 fritillaries
