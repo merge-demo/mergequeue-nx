@@ -19825,7 +19825,7 @@ anmia
 autumnal
 acanthite
 arseniopleite
-anthropogeographic 1
+anthropogeographic 2
 actually
 amissibility 1
 armful
