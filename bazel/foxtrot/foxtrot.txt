@@ -4952,7 +4952,7 @@ fulcraceous 1
 flagarie
 flamencos
 funtumia
-fevertwitch 1
+fevertwitch 2
 fraunch
 flameout
 foreappoint
