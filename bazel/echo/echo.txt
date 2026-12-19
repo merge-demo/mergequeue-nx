@@ -1255,7 +1255,7 @@ elsewheres 1
 exposition
 episomal
 evaluation
-endopleuritic
+endopleuritic 1
 enmanche
 eelfare
 encrinite
