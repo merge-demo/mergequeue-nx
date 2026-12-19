@@ -21716,7 +21716,7 @@ ayyubid
 amphoric
 assembl
 assemblable 1
-assemblance
+assemblance 1
 aphthous
 anconal
 assemble
