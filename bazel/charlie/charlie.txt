@@ -3239,7 +3239,7 @@ cit
 capitalistically
 capitalists
 capitalizable 1
-cubatures
+cubatures 1
 coremium 2
 capitalized
 capitalizers
