@@ -8333,7 +8333,7 @@ challas
 contraponend
 chamicuro
 calcifuge
-challenger
+challenger 1
 challengers
 challenging
 challie
