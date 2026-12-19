@@ -11385,7 +11385,7 @@ disciple
 depicter 2
 dispress
 drawl
-disciplinable
+disciplinable 1
 dishfuls
 deferentectomy
 dippers
