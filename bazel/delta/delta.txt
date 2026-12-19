@@ -728,7 +728,7 @@ dancing
 distale
 dictagraph
 dodging
-dander 1
+dander 2
 dandy
 dandiacally
 dandydom
