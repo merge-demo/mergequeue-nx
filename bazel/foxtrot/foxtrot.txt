@@ -8101,7 +8101,7 @@ flavouring
 feeble
 flasklet
 factorist
-fumacious 1
+fumacious 2
 farceur
 floodplain
 foret
