@@ -1140,7 +1140,7 @@ gerontocracies
 gallnut
 galyac
 groupment
-gunpowder 1
+gunpowder 2
 genion
 granddam
 gypsologist
