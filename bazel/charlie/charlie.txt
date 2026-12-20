@@ -14174,7 +14174,7 @@ cowlike 1
 circumaxial
 cobles
 circumaxillary
-cymose
+cymose 1
 circumbasal
 circumbendibus
 conception
