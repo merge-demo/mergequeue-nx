@@ -13213,7 +13213,7 @@ cyclicalness 1
 cyclide
 cubeb 1
 cyclindroid
-characterized
+characterized 1
 cyclings
 cupelled
 cyclism
