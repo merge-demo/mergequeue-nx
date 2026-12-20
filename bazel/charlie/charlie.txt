@@ -12052,7 +12052,7 @@ casal
 chorusmaster 1
 chorussed
 chorusses
-cathedralic
+cathedralic 1
 chorussing
 creatively
 coll
