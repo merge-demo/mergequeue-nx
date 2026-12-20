@@ -15315,7 +15315,7 @@ amphoriskos
 azulejo
 anticonscriptive
 antihierarchy
-akimbo
+akimbo 1
 aidless
 arroba
 antihierarchism
