@@ -10223,7 +10223,7 @@ galluses
 groundsel
 gonk
 geotonus
-glamourously 1
+glamourously 2
 galusha
 geissospermin
 gainsays
