@@ -6768,7 +6768,7 @@ celestify
 cuttages
 celestina
 celestite
-celestitude
+celestitude 1
 clivias
 celiadelphus
 celibacy
