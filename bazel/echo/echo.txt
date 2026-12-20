@@ -8071,7 +8071,7 @@ ectodermal
 exteriorly
 ego
 ektodynamorphic
-endamebic 1
+endamebic 2
 earthworks
 epineural
 euphrasy
