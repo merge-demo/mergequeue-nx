@@ -14859,7 +14859,7 @@ cartmaker 1
 cytopathic
 cosmine
 complected
-cheapies
+cheapies 1
 cajolingly
 cytopathogenic
 cytopathogenicity
