@@ -11435,7 +11435,7 @@ fallibleness
 formfeed 1
 frizers
 frigidarium
-firebase
+firebase 1
 fiducially
 fluviose 1
 falteringly 2
