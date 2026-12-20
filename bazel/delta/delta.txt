@@ -1663,7 +1663,7 @@ dentimeter 1
 deamidation
 deaminase
 digitize
-daws
+daws 1
 daw
 dextraural 1
 deamination
