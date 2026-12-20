@@ -1422,7 +1422,7 @@ focometry
 fallibly 1
 firewood
 futchell
-forbar
+forbar 1
 ferreted
 fattest
 finickin
