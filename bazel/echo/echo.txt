@@ -3391,7 +3391,7 @@ electrotechnics
 embarge
 espier
 enteropneustal 1
-estimator
+estimator 1
 equivocally
 epinephelus 1
 ebullate
