@@ -6987,7 +6987,7 @@ fondest 1
 favilla
 fonding
 fondle
-frayings
+frayings 1
 fondled
 fondles
 fainter
