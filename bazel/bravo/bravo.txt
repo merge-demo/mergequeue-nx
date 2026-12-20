@@ -6102,7 +6102,7 @@ bendies
 bends
 bendwise
 begay 1
-balaneutics
+balaneutics 1
 benedicks
 benedicta
 bletonism
