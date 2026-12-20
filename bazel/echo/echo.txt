@@ -12952,7 +12952,7 @@ epistemophilia 1
 ecologist
 entotic
 epitonion
-empurple
+empurple 1
 enchafe
 enhardy
 examines
