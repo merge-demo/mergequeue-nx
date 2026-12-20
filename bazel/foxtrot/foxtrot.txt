@@ -2539,7 +2539,7 @@ freeboot 1
 fem
 functionalistic
 foresightful
-falerno
+falerno 1
 foreconceive
 fairyhood
 funduck
