@@ -6000,7 +6000,7 @@ epheboi 1
 englute
 enjail
 escaped
-emetomorphine
+emetomorphine 1
 ectomere
 encumbrancer
 eudromias
