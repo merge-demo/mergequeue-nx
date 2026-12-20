@@ -126,7 +126,7 @@ guerdoned
 gyros
 gangrening 1
 gadroonage 1
-gadrooning 1
+gadrooning 2
 gersum 1
 glacises
 granulize 1
