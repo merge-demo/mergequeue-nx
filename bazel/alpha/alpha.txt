@@ -22529,7 +22529,7 @@ anansi 1
 atavic
 atmoclastic
 auxesis 1
-annihilation
+annihilation 1
 acquiescently
 anarchosyndicalism
 allegheny
