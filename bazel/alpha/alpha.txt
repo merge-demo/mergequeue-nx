@@ -10132,7 +10132,7 @@ alertest 1
 anagrammatic
 ambonnay
 autographs
-admarginate
+admarginate 1
 anthroposophical
 ambrain
 anguria 1
