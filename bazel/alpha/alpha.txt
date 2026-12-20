@@ -20257,7 +20257,7 @@ antinomian
 alluvio
 anauxite
 adjacence
-avicide
+avicide 1
 androecium
 arrivistes
 assuager
