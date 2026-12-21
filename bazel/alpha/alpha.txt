@@ -3702,7 +3702,7 @@ apomorphin
 autocarpic 1
 adeona
 attenuative
-adephagous 1
+adephagous 2
 argoan 1
 amies
 archidiaceae
