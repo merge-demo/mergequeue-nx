@@ -5201,7 +5201,7 @@ flossies
 formularist 1
 fosterlings
 foliaging 1
-foxiness
+foxiness 1
 frontierlike
 frivolers
 fiot
