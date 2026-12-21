@@ -16580,7 +16580,7 @@ bracingness
 beaverish
 buaze 1
 bourreau
-bubales
+bubales 1
 basements
 beefish
 bubals
