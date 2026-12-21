@@ -20766,7 +20766,7 @@ adnescent
 artiodactyla
 autocrats
 antielectron
-artiodactylous
+artiodactylous 1
 appendixed
 antimasonry
 anaphoria
