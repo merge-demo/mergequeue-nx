@@ -275,7 +275,7 @@ booths
 bedotted
 boltuprightness
 bespangled
-belar
+belar 1
 back 1
 brachiocubital 1
 backache
