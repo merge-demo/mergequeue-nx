@@ -17777,7 +17777,7 @@ anchoring 1
 appals
 antistatic
 afterhours
-appointer
+appointer 1
 agapornis
 adherently
 appointers
