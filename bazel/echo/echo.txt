@@ -8486,7 +8486,7 @@ ergatandrous
 exterminators 1
 electrodissolution
 eydent
-expansions
+expansions 1
 externally
 endball 1
 exculpation
