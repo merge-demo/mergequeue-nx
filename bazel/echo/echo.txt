@@ -12947,7 +12947,7 @@ electrolysation 1
 enhaunt
 eulogiae
 expectancy
-endotherm
+endotherm 1
 epistemophilia 1
 ecologist
 entotic
