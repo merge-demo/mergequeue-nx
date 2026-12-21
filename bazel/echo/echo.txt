@@ -7508,7 +7508,7 @@ exocoetidae
 extensively
 ephrathite 1
 estrins 1
-estall
+estall 1
 eophytic
 endited
 eastmost
