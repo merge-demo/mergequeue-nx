@@ -1373,7 +1373,7 @@ flenser
 fatiscent 1
 fullword
 filicology 1
-fishboat
+fishboat 1
 fatly
 floscularia
 februation
