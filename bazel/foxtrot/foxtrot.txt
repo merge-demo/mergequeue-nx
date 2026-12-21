@@ -7029,7 +7029,7 @@ fons 1
 fauxbourdon
 folkloristic
 ferrum
-forgiveness
+forgiveness 1
 fontal
 freakout
 fulmining
