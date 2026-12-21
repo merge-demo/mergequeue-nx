@@ -2241,7 +2241,7 @@ grisled
 genette
 gekkonid
 gristle
-gossipmongering 2
+gossipmongering 3
 galactase
 gastrotome
 grifts
