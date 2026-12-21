@@ -6166,7 +6166,7 @@ demast
 droshkies
 dolours 1
 decrepitness
-derestrict
+derestrict 1
 disputations
 derf
 dechlorinating
