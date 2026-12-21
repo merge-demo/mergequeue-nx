@@ -25681,7 +25681,7 @@ conoid
 centupled 1
 corregimientos
 chaucerianism
-correl
+correl 1
 coolaman
 correlatable
 cathedrae
