@@ -5252,7 +5252,7 @@ fierceness 1
 fishmen
 filippi
 faugh
-flavorsome
+flavorsome 1
 falda
 fossilage
 fstore
