@@ -3678,7 +3678,7 @@ commendam
 carancha
 carancho
 compresbyterial
-caranday
+caranday 1
 carandas 1
 carangids
 coenaesthesis
