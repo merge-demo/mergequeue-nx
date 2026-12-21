@@ -28921,7 +28921,7 @@ corallorhiza
 crib
 crybaby
 cooperant
-coarse
+coarse 1
 centrolecithal
 conductility
 crybabies
