@@ -2430,7 +2430,7 @@ excoriates
 epistle
 eumenidean 1
 empiristic
-esloign
+esloign 1
 ehrwaldite
 ethionamide
 erythroclasis
