@@ -4974,7 +4974,7 @@ cartographical
 cartographically
 carton
 cartoner 1
-cartonful
+cartonful 1
 covinously
 crimmers
 carpitis
