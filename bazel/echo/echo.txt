@@ -3352,7 +3352,7 @@ endodermis
 ecdyses 1
 eyry
 entrep
-eulogic
+eulogic 1
 expresses
 environed 2
 elegies
