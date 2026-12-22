@@ -5282,7 +5282,7 @@ dissemblers 1
 densifying
 disharmonism
 dilatometry
-danaro
+danaro 1
 diglottic
 disscepter
 dewey
