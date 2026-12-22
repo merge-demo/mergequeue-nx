@@ -7960,7 +7960,7 @@ alkalis
 acetphenetidin
 aletap
 actos
-autarchy 1
+autarchy 2
 arabin
 angie
 alethiologist
