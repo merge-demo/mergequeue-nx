@@ -8321,7 +8321,7 @@ bepelt
 bigheaded 1
 blastostylar
 balk
-brusque
+brusque 1
 blastocarpous
 bantings
 bonefishes
