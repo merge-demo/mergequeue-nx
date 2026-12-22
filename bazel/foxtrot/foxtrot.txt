@@ -9015,7 +9015,7 @@ fasc
 foremistress 2
 fizelyite
 feeling
-freakery
+freakery 1
 flimflammer
 fistle
 foxier
