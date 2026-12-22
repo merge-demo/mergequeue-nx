@@ -1296,7 +1296,7 @@ doitrified
 dardanarius
 disturbed
 daturism 1
-delusive
+delusive 1
 diphycercal
 dauber
 distinguishingly
