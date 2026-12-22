@@ -9324,7 +9324,7 @@ goldenback
 giggles 1
 gamesome
 gauffre
-gallipot
+gallipot 1
 gromia
 gerundially
 gigantostracan
