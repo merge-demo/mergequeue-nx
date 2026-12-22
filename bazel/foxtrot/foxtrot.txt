@@ -25,7 +25,7 @@ fashional 1
 fanciest 1
 furiouser
 febricula
-freeman
+freeman 1
 fasciculately 1
 floodlet 1
 fourchee
