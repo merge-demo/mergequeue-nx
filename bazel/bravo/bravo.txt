@@ -15376,7 +15376,7 @@ brachypterous
 brigandine
 bandhu
 brigantia
-brigantines 1
+brigantines 2
 brigatry
 brigetty
 beliquoring
