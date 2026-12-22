@@ -7970,7 +7970,7 @@ bioxalate
 bichos
 bichromatize
 bedebt 1
-bellworts
+bellworts 1
 bicyanide
 bicyclers
 bicyclic
