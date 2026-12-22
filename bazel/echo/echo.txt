@@ -3723,7 +3723,7 @@ exculpated
 ephemerons
 echelette 1
 exhaustivity
-egoistry 1
+egoistry 2
 embrittle
 enfranchised
 echinochrome
