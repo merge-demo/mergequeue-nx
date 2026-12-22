@@ -7557,7 +7557,7 @@ abolitionise
 acetal 1
 aquamanale
 artificiality
-amphipodal
+amphipodal 1
 amercer
 alcahests
 apertion 1
