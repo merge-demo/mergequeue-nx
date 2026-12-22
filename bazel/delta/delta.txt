@@ -1674,7 +1674,7 @@ dichastic
 dandle
 deanships
 dothiorella
-deanthropomorphism
+deanthropomorphism 1
 diasynthesis 1
 deanthropomorphization
 deappetizing 1
