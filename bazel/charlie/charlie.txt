@@ -30504,7 +30504,7 @@ cuba
 cubages
 cubicovariant 1
 corozos
-cubane
+cubane 1
 cubangle
 cubanite
 cubatory
