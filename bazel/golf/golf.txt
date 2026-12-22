@@ -6287,7 +6287,7 @@ grundyist
 galop
 governessy
 gid
-gobbles 1
+gobbles 2
 glaucescent 1
 ginzoes
 grege
