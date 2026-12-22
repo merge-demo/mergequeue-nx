@@ -12491,7 +12491,7 @@ enneadic
 electrifying
 electroosmosis 1
 enomania
-escarbuncle
+escarbuncle 1
 esophagotomy
 enrollees
 eximidus
