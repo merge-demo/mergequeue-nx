@@ -13708,7 +13708,7 @@ enfasten
 epiplasm
 equiaxe 1
 ergocalciferol
-externs
+externs 1
 endothelioblastoma
 ewers
 exhaustedness
