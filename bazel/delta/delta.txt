@@ -5797,7 +5797,7 @@ deportations 1
 decriminalized
 dissipatedly
 dewer
-disoxygenate
+disoxygenate 1
 dainties
 datableness
 diaxial
