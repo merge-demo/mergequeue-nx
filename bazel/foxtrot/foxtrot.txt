@@ -2981,7 +2981,7 @@ fading 1
 fewterer 1
 francophil
 fewtrils
-follower 1
+follower 2
 flanned
 freethinker
 ferrels
