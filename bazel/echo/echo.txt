@@ -6716,7 +6716,7 @@ expertising
 entosclerite
 eulogiser 1
 ecrevisse
-epulis
+epulis 1
 espundia
 endamebiasis
 entertainingly
