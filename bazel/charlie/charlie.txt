@@ -26983,7 +26983,7 @@ culotte
 carbethoxyl
 counteropposite 1
 chiococcine
-copen
+copen 1
 counterorder
 counterpace
 cranium
