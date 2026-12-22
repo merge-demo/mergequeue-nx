@@ -10854,7 +10854,7 @@ culvert
 chipmunk
 claviharp
 chipmunks 1
-chrysochrous
+chrysochrous 1
 chipolata
 coleopteroid
 cordwain
