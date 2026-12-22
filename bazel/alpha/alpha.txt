@@ -5371,7 +5371,7 @@ aggrandizable
 affrightful
 affydavy
 acid
-affrightment
+affrightment 1
 affronted
 affrontedness
 anidiomatic
