@@ -11704,7 +11704,7 @@ epileptologist
 ephraimitish 1
 epistemologically
 erythrolysin 2
-earscrew
+earscrew 1
 emphatic
 escolar
 enfolding
