@@ -5579,7 +5579,7 @@ donatistic
 dibber
 dustfall
 draftable 1
-depended
+depended 1
 dolichopellic
 dependence
 desensitizes
