@@ -17950,7 +17950,7 @@ dugongs
 determinacy
 demandable
 dossals
-dietitian 1
+dietitian 2
 dugouts
 dugs
 dugway
