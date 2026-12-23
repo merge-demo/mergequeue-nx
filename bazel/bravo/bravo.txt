@@ -2307,7 +2307,7 @@ bubaline
 bullrings
 braggers 1
 bagger
-bartholomite
+bartholomite 1
 blameably
 baobab
 biasways
