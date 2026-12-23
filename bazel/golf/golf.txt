@@ -8968,7 +8968,7 @@ gastrodidymus 1
 gridelin
 griding 1
 gasped
-galvo
+galvo 1
 greyhens
 greenbul
 glenlivet
