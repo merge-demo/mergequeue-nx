@@ -10866,7 +10866,7 @@ frowardly
 fon
 frontalis 1
 fluvioterrestrial
-fustianist
+fustianist 1
 filigreing
 filagreing
 fractiously
