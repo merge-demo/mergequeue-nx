@@ -3615,7 +3615,7 @@ caaba
 cinques 1
 circle
 caraboid
-carabus
+carabus 1
 caracara
 carack
 caracks
