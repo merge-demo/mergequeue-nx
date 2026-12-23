@@ -536,7 +536,7 @@ gomphocarpus
 getters
 gnetaceous
 gamodemes
-galler 1
+galler 2
 grandmammy 1
 grandsirs
 germanium
