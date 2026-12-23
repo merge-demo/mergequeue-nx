@@ -10991,7 +10991,7 @@ fausen
 frostiest 1
 flintiest
 foreproffer
-foreweep
+foreweep 1
 fatlike
 furfurol
 fumblers
