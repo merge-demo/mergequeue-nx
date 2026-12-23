@@ -3817,7 +3817,7 @@ flyflap
 freon
 ferritization
 frizzliest 1
-frocklike
+frocklike 1
 frijolillo
 filigreeing
 flanconnade
