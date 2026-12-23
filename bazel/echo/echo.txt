@@ -1424,7 +1424,7 @@ epitasis
 epithalamia 1
 etherified
 essenced
-ebrious
+ebrious 1
 endpiece
 entodermal
 epipodialia
