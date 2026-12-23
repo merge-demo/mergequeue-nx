@@ -5492,7 +5492,7 @@ gluttery
 glyster
 galumphed 1
 gablet 1
-grande
+grande 1
 ganoids
 gimmer
 goods
