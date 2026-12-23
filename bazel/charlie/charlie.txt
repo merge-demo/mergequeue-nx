@@ -9151,7 +9151,7 @@ cartoned
 coalface
 chartularies 1
 citrene
-chartulas
+chartulas 1
 charwoman
 centipedes
 conservatives
