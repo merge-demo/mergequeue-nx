@@ -3371,7 +3371,7 @@ firmisternia 1
 flashers
 fieldish
 funereality
-fattener 1
+fattener 2
 furriners
 fibromatous
 fossores
