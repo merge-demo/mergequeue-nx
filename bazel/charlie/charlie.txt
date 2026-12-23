@@ -31066,7 +31066,7 @@ cumulatist 1
 choughs
 cumulative
 chervonets
-cumulativeness
+cumulativeness 1
 countersunk
 cumulene
 cossacks
