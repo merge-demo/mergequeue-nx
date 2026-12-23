@@ -13902,7 +13902,7 @@ bowshot
 bulbaceous 1
 brainish
 bowshots 1
-bombarder
+bombarder 1
 backstopped
 backhauled
 billback
