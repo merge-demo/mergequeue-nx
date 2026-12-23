@@ -22323,7 +22323,7 @@ astrionics
 asynartete
 antitetanolysin
 ableeze 1
-arterials
+arterials 1
 algaeologist
 autopsychology
 astrobiologies 1
