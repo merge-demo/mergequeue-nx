@@ -579,7 +579,7 @@ geohydrology
 gynaecocoenic
 gramary
 globelet
-gowan 1
+gowan 2
 gladding
 gallicizer
 galliform
