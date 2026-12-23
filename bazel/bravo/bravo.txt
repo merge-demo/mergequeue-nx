@@ -1026,7 +1026,7 @@ bad
 bailers
 brees 1
 bunglings
-bailiaries
+bailiaries 1
 bargainwise
 bailieries
 botargos
