@@ -11904,7 +11904,7 @@ calculative
 culet
 crinkling
 choregus
-choreguses
+choreguses 1
 contrivers
 choreic
 choreiform
