@@ -14483,7 +14483,7 @@ brambleberry
 brambles
 branchy
 botch 1
-beerily
+beerily 1
 balanophorin
 beambird
 battleful
