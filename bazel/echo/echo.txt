@@ -12750,7 +12750,7 @@ emulatively 1
 ethers
 emmenagogic
 equivoque
-enterococcal 1
+enterococcal 2
 epistomian
 enfetters
 emarginula
