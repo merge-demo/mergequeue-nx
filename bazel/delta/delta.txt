@@ -10252,7 +10252,7 @@ dins
 defenestrate
 dinted
 dintless 1
-ducal
+ducal 1
 degradedly
 dinus
 dermoskeleton
