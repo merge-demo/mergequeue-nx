@@ -10074,7 +10074,7 @@ axmen 1
 antiformant
 amblycephalus
 atmology
-amblydactyla
+amblydactyla 1
 asymptomatically 1
 ammoniemia
 agarita
