@@ -16391,7 +16391,7 @@ antler
 adherescence 1
 antlers
 accroached
-audibly 1
+audibly 2
 antlid
 antre
 antling
