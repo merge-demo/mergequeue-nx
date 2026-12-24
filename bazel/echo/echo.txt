@@ -3247,7 +3247,7 @@ elul 1
 epidemic
 erects
 enclitical
-encephalotomy
+encephalotomy 1
 eyesore
 entrench
 episcleral
