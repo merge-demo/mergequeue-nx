@@ -1279,7 +1279,7 @@ bassarid
 blowsiest 1
 bloke
 bittocks
-burgomaster
+burgomaster 1
 bari
 boldoine
 brahmism
