@@ -7146,7 +7146,7 @@ fatherlandish
 femicide 1
 forbathe
 forebroads
-forgottenness
+forgottenness 1
 fredaine 1
 foosterer
 footfarer
