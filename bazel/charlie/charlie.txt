@@ -27043,7 +27043,7 @@ counterpreach
 counterprick
 cark 1
 combinatoric
-counterprinciple 1
+counterprinciple 2
 counterprocess
 counterproductive
 counterproductively
