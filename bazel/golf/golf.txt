@@ -6349,7 +6349,7 @@ gastrectasis
 gonake 1
 gradating
 goethian
-gam
+gam 1
 groceries
 geotropism
 goety 1
