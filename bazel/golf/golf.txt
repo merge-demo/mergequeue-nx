@@ -10657,7 +10657,7 @@ gasolines
 gametogony 1
 gladius 1
 gyric
-goatsbane
+goatsbane 1
 galp
 gurgoyle
 glaiketness
