@@ -26224,7 +26224,7 @@ chandeliers
 cyanite
 cossaean 1
 cosse
-carnivority
+carnivority 1
 cosset
 controled
 cosseting
