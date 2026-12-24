@@ -6594,7 +6594,7 @@ erysimum
 enhuile 1
 enwind
 exolemma
-emove
+emove 1
 eligenda
 ergothioneine
 exodontia
