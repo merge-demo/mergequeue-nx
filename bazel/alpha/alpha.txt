@@ -18965,7 +18965,7 @@ ammelin
 architectress
 architects 1
 ambassadorships
-autoallogamy
+autoallogamy 1
 alidade
 architecturalist
 architecture
