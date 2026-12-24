@@ -1134,7 +1134,7 @@ fennels 1
 flexures
 flippers
 filberts
-forefends
+forefends 1
 flockling
 fimbriodentate
 flagrance
