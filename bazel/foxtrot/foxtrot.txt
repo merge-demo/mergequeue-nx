@@ -9297,7 +9297,7 @@ flagons
 fordull
 foregoers
 foremost 1
-fabrikoid 1
+fabrikoid 2
 fruticeta
 flukey
 forsado
