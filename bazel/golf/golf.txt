@@ -71,7 +71,7 @@ gandum 1
 graftproof 1
 galliums
 grayish
-giddap
+giddap 1
 glowing
 graticule
 geotical
