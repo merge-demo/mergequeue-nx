@@ -11755,7 +11755,7 @@ fuzzier
 fuzziest 1
 forstraught
 fertilitate 1
-fianna
+fianna 1
 forloin
 fullhearted
 fellowred
