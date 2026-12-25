@@ -1056,7 +1056,7 @@ foraging
 fogas
 fastigiately 1
 faro
-fluoridization 1
+fluoridization 2
 floriken
 floter
 foredestining
