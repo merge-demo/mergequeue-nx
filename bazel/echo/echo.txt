@@ -4399,7 +4399,7 @@ enarthrodia
 engagers 1
 excretes 3
 embryons
-evacuates
+evacuates 1
 enations
 euripos 1
 enbrave
