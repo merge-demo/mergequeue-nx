@@ -6902,7 +6902,7 @@ gangliomata
 graftonite 1
 groundspeed
 greillade
-gooders
+gooders 1
 goodheartedness
 goody
 giganticide
