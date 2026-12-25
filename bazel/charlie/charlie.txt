@@ -14463,7 +14463,7 @@ cirsoid 2
 cirsomphalos
 cirsophthalmia
 completable
-cirsotomy
+cirsotomy 1
 cirsotomies
 cirterion
 cyrtoceras
