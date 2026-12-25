@@ -7279,7 +7279,7 @@ blanked
 betake
 buckshees
 barkevikite
-betakes 1
+betakes 2
 betaking
 beneventana
 bacalao
