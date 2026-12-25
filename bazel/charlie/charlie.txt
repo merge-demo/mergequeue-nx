@@ -29505,7 +29505,7 @@ conjunctional
 continental
 culpatory
 crystallometric
-crystallose 1
+crystallose 2
 checkerboard
 coevality
 crystallurgy
