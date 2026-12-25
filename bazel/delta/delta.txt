@@ -3373,7 +3373,7 @@ dictative 1
 defis
 deflagrable
 desophistication
-dialling
+dialling 1
 decolor
 disrestore
 dynagraph
