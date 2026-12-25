@@ -7774,7 +7774,7 @@ encephalogram
 equispatial
 exotisms
 easternmost 1
-embolite
+embolite 1
 expedientially
 episodes
 electrodynamical
