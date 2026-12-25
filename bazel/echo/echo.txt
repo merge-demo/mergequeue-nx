@@ -6385,7 +6385,7 @@ ebbed
 episcopize 1
 eprouvette
 enshrined
-enshrinement
+enshrinement 1
 embars
 enshrinements
 endovaccination
