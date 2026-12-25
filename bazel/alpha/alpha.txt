@@ -21492,7 +21492,7 @@ archabomination
 aspersive
 abirritant
 adephaga
-assertorical
+assertorical 1
 allagophyllous
 anderun
 aspersively 1
