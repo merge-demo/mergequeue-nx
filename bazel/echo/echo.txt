@@ -13177,7 +13177,7 @@ equiconvex
 erythea 1
 erotisms
 enfeature
-episcotister
+episcotister 1
 expiable
 excubitorium
 entailment
