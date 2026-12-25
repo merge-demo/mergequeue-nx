@@ -7563,7 +7563,7 @@ floggers
 foggier
 fractionise 1
 forecourts 1
-freeholding 1
+freeholding 2
 fulmen
 frau
 furuncles
