@@ -12064,7 +12064,7 @@ expurgatorial
 embalmed
 excortication
 eschewals
-enlightener
+enlightener 1
 eruptions
 epanaleptic
 expediate
