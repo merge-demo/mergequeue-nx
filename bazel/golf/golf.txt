@@ -8218,7 +8218,7 @@ graphemically
 gris
 gasconading
 genevois 1
-graphemics
+graphemics 1
 graphically
 glutamates
 glorioso
