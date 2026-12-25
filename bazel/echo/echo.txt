@@ -5200,7 +5200,7 @@ elephants 1
 electrology
 economists
 entocoele
-ergotist
+ergotist 1
 enterovirus
 eastings
 electroballistician
