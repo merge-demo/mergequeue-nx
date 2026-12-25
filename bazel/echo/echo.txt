@@ -8074,7 +8074,7 @@ ektodynamorphic
 endamebic 1
 earthworks
 epineural
-euphrasy
+euphrasy 1
 exosporal
 empeopled
 emerize
