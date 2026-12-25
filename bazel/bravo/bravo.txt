@@ -9638,7 +9638,7 @@ bulleting 1
 bisimine
 breaches
 bullish
-bisymmetry
+bisymmetry 1
 brandyman
 bushily
 bisymmetrical
