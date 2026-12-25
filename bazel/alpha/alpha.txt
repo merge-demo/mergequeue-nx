@@ -2323,7 +2323,7 @@ acidulate
 acidulated
 azuline
 acephalism
-acidulously
+acidulously 1
 acidurias
 arteriole
 annihil
