@@ -4458,7 +4458,7 @@ coprincipate 1
 caseates
 cert
 carli
-choruslike
+choruslike 1
 crackleware 1
 carlylean
 carlyleian
