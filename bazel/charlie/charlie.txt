@@ -9300,7 +9300,7 @@ chaucerian
 chauchat 1
 ceratophyllaceae
 cuorin
-conjunctive
+conjunctive 1
 chauffage
 chauffer
 chauffeured
