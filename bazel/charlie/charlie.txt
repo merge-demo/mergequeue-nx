@@ -25823,7 +25823,7 @@ coir
 corrugent
 cryptonym 1
 corrup
-carolinian
+carolinian 1
 chelinga
 compellative
 corruptedness
