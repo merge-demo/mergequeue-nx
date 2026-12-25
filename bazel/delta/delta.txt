@@ -14909,7 +14909,7 @@ dodecane 1
 domeykite
 disciplelike 1
 dodecapartite
-dodecaphonic
+dodecaphonic 1
 diverts
 dodecaphonism
 demibastion
