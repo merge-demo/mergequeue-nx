@@ -3771,7 +3771,7 @@ dehorted
 defatigate
 dehorting 1
 digitoxin
-decompensation
+decompensation 1
 duckweed
 dehumanising
 dehumanization
