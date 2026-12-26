@@ -2610,7 +2610,7 @@ demishirt
 decoctum
 drudgery
 decode
-dartars 1
+dartars 2
 distributional
 ducture
 deignous
