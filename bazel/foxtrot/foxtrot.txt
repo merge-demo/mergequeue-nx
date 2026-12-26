@@ -1763,7 +1763,7 @@ frogface 1
 foreslack
 forsterite
 farfet
-farsalah
+farsalah 1
 frize 1
 forlorn
 foundery
