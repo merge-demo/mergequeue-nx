@@ -5793,7 +5793,7 @@ bedlamic 1
 bombyliidae
 bryozoan
 batfish 1
-bimetallism
+bimetallism 1
 berengelite
 bonasa
 bellhouse
