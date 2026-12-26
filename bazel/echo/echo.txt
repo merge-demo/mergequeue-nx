@@ -8492,7 +8492,7 @@ endball 1
 exculpation
 eleemosynariness
 evolutive
-eupyrene
+eupyrene 1
 empties
 enneatical
 epulo
