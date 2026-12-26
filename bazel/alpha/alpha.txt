@@ -9713,7 +9713,7 @@ alveoli
 alveoliform
 aduncated 1
 aquatints
-alveololabial
+alveololabial 1
 achene
 ambries 1
 alveololingual
