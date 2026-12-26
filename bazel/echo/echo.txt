@@ -6593,7 +6593,7 @@ emigrates
 erysimum
 enhuile 1
 enwind
-exolemma
+exolemma 1
 emove
 eligenda
 ergothioneine
