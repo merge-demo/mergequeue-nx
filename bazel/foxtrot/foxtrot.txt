@@ -4337,7 +4337,7 @@ foreleech
 ferritin 1
 farewelled
 firms
-firns
+firns 1
 freespac
 fleshings
 formicivora
