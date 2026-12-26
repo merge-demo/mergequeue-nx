@@ -1640,7 +1640,7 @@ deodate
 datolitic
 domify 1
 devertebrated
-daydrudge 1
+daydrudge 2
 dealkylate
 daundered
 disassembler
