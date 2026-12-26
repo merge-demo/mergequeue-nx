@@ -2623,7 +2623,7 @@ farandmen 1
 foraminated
 folkfree 1
 frowzier
-ferruginating
+ferruginating 1
 fulful 1
 flashly
 framesmith
