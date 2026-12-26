@@ -1193,7 +1193,7 @@ deaminization 1
 disestablishmentarian
 dastardize
 diaphragmal
-dastardly
+dastardly 1
 dasturi
 dreggish
 datably
