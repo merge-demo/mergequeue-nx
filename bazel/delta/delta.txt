@@ -16956,7 +16956,7 @@ drearly
 drearness
 decimalist
 drecks
-dermatherm
+dermatherm 1
 demihorse
 dullness
 downcurve
