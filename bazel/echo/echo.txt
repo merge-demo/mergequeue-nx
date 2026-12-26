@@ -3727,7 +3727,7 @@ egoistry 1
 embrittle
 enfranchised
 echinochrome
-escobilla
+escobilla 1
 enravishingly
 embrittling
 embryulcia
