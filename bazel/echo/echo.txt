@@ -1005,7 +1005,7 @@ enterocinetic
 epoxide
 endearments
 equisetales 1
-emblazing
+emblazing 1
 esophageal
 edder
 epiphora 1
