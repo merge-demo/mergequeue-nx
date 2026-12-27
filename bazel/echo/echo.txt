@@ -4042,7 +4042,7 @@ empyemic
 empiercement
 evirato
 extensibleness 1
-epirogenetic
+epirogenetic 1
 evaporative
 exedent
 evidenced
