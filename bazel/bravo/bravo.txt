@@ -16726,7 +16726,7 @@ bucks
 blinders
 bucksaw
 bids 1
-bistorta 1
+bistorta 2
 bedfoot
 bariatrics
 bucktooth
