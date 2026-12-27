@@ -6776,7 +6776,7 @@ costard
 celibatic
 conducent 1
 coroun
-celibatory
+celibatory 1
 celidography
 chatteringly
 celiectomy
