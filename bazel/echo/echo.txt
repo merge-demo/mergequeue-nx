@@ -6919,7 +6919,7 @@ escudos
 embonpoint 1
 ephoric
 eighteenths
-exuviable 1
+exuviable 2
 ebullitive
 engendered
 educabilian
