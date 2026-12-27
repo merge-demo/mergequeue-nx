@@ -378,7 +378,7 @@ gaoled 1
 glaive 1
 gentiles
 glossophagine
-goto
+goto 1
 gansy 1
 glumpily 2
 goatskins
