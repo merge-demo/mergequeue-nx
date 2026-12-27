@@ -4044,7 +4044,7 @@ evirato
 extensibleness 1
 epirogenetic
 evaporative
-exedent
+exedent 1
 evidenced
 esuriency
 evangelize
