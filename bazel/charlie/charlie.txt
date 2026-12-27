@@ -22656,7 +22656,7 @@ calorized
 continualness
 chebule
 crossgrainedness 1
-counterdecision
+counterdecision 1
 ciderlike
 caseworms
 conocarpus
