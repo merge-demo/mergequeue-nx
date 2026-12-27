@@ -24193,7 +24193,7 @@ autolater
 advertising 1
 autolatry
 aguara
-artemia
+artemia 1
 antherless 1
 autolithograph
 autoinfection 1
