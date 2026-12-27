@@ -930,7 +930,7 @@ bidarkas 1
 bagwig
 buddhology
 branny
-bungaloid
+bungaloid 1
 brownout
 bagwigged
 bagwyn 1
