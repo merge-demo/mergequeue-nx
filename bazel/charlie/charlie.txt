@@ -25985,7 +25985,7 @@ corvorant 1
 cantiga
 corvus
 commissars
-cosaque
+cosaque 1
 corneum
 coppled
 coscet
