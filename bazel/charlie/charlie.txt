@@ -2318,7 +2318,7 @@ caprone
 chylocyst
 cipher
 canalete
-canali
+canali 1
 canalicular
 convenance
 curatial
