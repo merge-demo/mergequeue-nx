@@ -4723,7 +4723,7 @@ fictation
 fruitfuller
 frumentarious 1
 flabbergast
-forkfuls
+forkfuls 1
 fougue
 feathermonger
 fobbing
