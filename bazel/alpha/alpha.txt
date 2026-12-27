@@ -10345,7 +10345,7 @@ attains
 anaphorically
 affination
 athetized
-ataxic 1
+ataxic 2
 aristocratically
 alkalic
 amerces
