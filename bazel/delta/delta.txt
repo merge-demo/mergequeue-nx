@@ -11773,7 +11773,7 @@ discrepated
 diskless
 discrepation 1
 dullardism
-dehydrogenize
+dehydrogenize 1
 drawplate
 dexamethasone
 distally
