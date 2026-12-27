@@ -12264,7 +12264,7 @@ anciently
 ancile
 alshain 1
 ancilla
-anticks
+anticks 1
 asimen
 ancylopod
 acneiform
