@@ -1462,7 +1462,7 @@ balkiest 1
 byronize
 balkiness
 balking
-budgy
+budgy 1
 backbiter
 boyarisms
 blighter
