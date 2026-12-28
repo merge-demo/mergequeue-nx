@@ -2136,7 +2136,7 @@ elastivity
 eleusine
 externat
 emperish 3
-equilibrio
+equilibrio 1
 epipubes
 equiangle
 elastomers
