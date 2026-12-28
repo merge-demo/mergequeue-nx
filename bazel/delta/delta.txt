@@ -5782,7 +5782,7 @@ depones
 deponing
 distributee
 doodler
-depopulation 1
+depopulation 2
 denitrize
 debeak
 depopulative
