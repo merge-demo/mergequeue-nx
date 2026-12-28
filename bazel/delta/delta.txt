@@ -14069,7 +14069,7 @@ dryopithecinae 1
 dispensable
 deluging 1
 distributionist
-divariant
+divariant 1
 deservingness
 dittoed
 distributor
