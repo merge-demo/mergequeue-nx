@@ -8256,7 +8256,7 @@ christianomastix
 chalcogen
 chalcogenide
 coenaculum 1
-comas
+comas 1
 chalcography
 caucho
 chalcographic
