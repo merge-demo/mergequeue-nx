@@ -9420,7 +9420,7 @@ gingerliness
 glycollide 1
 gabionage
 groupies
-ghastfully
+ghastfully 1
 grouchiness 1
 geminally
 gitksan
