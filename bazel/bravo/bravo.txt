@@ -5762,7 +5762,7 @@ bellboy
 bulbochaete
 bursula 1
 bood
-biarticular
+biarticular 1
 bylining
 bellboys 1
 belay
