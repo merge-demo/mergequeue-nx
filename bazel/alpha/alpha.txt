@@ -3931,7 +3931,7 @@ aphidian
 alarmed
 argentamide
 adjunctively
-adjunctly 1
+adjunctly 2
 analogia
 admissory
 adjured
