@@ -1994,7 +1994,7 @@ bandcutter
 bhaiachara
 banisher 1
 banishing
-banishment
+banishment 1
 banyuls
 baniva 1
 brittonic
