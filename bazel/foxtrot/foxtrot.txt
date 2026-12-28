@@ -5204,7 +5204,7 @@ foliaging 1
 foxiness
 frontierlike
 frivolers
-fiot
+fiot 1
 foreclaw
 fuchsia
 frumpery
