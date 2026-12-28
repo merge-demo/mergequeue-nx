@@ -6566,7 +6566,7 @@ doddies
 descrive
 descure
 dabchick
-desecrater
+desecrater 1
 duckfooted
 duet
 dermol
