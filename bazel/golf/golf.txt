@@ -8378,7 +8378,7 @@ ganoid
 granites 1
 genro
 guisards
-gerundival 1
+gerundival 2
 gingerbread
 guns
 glucid
