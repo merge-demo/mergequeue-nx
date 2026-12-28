@@ -8917,7 +8917,7 @@ allantoid
 admired
 alloyage
 alloiogenesis 1
-assizer
+assizer 1
 alloiometric
 adjustments
 acrogenic
