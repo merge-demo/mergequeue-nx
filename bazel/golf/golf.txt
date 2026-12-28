@@ -9255,7 +9255,7 @@ grittie
 gutturality
 grivna
 galeres
-grizzel
+grizzel 1
 gibingly 1
 glowworm
 guts
