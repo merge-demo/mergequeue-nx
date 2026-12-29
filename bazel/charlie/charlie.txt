@@ -25036,7 +25036,7 @@ cordoning
 cordonnet
 chere 1
 cordons
-cords
+cords 1
 craftmanship
 courteously
 crosscourt
