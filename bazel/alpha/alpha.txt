@@ -17649,7 +17649,7 @@ albizia
 ancestrally 1
 anticontagion
 adsorbents 1
-amphipleura
+amphipleura 1
 appetitious
 anopsia
 adultness
