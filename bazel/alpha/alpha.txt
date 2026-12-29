@@ -9578,7 +9578,7 @@ autoionization
 antepileptic
 amuse
 aspersors
-altruists
+altruists 1
 altun
 anisomeles
 alimentary
