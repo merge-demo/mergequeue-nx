@@ -27523,7 +27523,7 @@ cocas 1
 canephoros
 covenance
 cammed
-covenantal
+covenantal 1
 corrodant
 cypridinoid
 cisted
