@@ -13083,7 +13083,7 @@ eleuin
 ejectable
 expenditrix 1
 ecclesiophobia
-enfonced
+enfonced 1
 euclid
 epimyocardium
 equanimousness
