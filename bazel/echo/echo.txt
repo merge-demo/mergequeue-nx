@@ -4625,7 +4625,7 @@ exeunt
 elucubrate
 excellent
 exarchs
-egotists
+egotists 1
 equinities
 enchyma 1
 estheticism 1
