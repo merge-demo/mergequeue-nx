@@ -3294,7 +3294,7 @@ basiotripsy 1
 branchway
 boobyism
 bookwork
-basipetal
+basipetal 1
 basipodite
 blank
 basipterygium
