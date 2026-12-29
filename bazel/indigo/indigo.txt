@@ -2393,7 +2393,7 @@ idsqrwmnp
 idstog
 idsxoewwu
 idsz 1
-idtctl
+idtctl 1
 idtdyu
 idterv
 idtfhwtffuk
