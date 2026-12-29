@@ -10674,7 +10674,7 @@ grove
 glyphographic
 generalty
 glycerols
-gurnard 1
+gurnard 2
 gib
 gastroenteroptosis
 glaucomatous 1
