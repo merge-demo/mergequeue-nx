@@ -374,7 +374,7 @@ gelded
 galangin
 golundauze 1
 gavot
-gaoled 1
+gaoled 2
 glaive 1
 gentiles
 glossophagine
