@@ -3287,7 +3287,7 @@ farewells
 fiddlefaced 1
 fiddlerfish
 fraticellian
-ferrites
+ferrites 1
 faunology
 fluidrams
 ferrimagnetically
