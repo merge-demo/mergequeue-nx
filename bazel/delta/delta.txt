@@ -16816,7 +16816,7 @@ decurtate
 daniglacial
 disallowances 1
 decapitable
-dissuited
+dissuited 1
 drawgate
 dividers 1
 deuteride
