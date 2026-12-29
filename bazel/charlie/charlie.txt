@@ -19302,7 +19302,7 @@ colonised
 colonising
 colonist
 colonizable
-colonize 1
+colonize 2
 comminating
 courted
 colonnade
