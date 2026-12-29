@@ -12100,7 +12100,7 @@ devilism 1
 defuzed
 disrank 1
 diamondback
-dojiggy
+dojiggy 1
 disentrancing
 daisies
 destemper 1
