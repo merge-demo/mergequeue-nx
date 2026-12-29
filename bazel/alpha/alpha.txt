@@ -16325,7 +16325,7 @@ arculite
 afros 1
 adfroze
 antitruster
-antituberculosis
+antituberculosis 1
 artophoria
 antituberculotic
 anticholagogue
