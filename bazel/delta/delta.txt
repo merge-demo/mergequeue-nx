@@ -10255,7 +10255,7 @@ dintless 1
 ducal
 degradedly
 dinus
-dermoskeleton
+dermoskeleton 1
 distaste
 doura
 dutch
