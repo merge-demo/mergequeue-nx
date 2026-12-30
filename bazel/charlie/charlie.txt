@@ -22567,7 +22567,7 @@ chg
 cosech
 connaturalness 1
 connature 1
-calumniatory
+calumniatory 1
 connaught
 connectable
 connected
