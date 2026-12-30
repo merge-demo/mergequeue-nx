@@ -11640,7 +11640,7 @@ dionymal
 defeminise
 dinder
 discoplasm 1
-dostoevsky
+dostoevsky 1
 damsite
 denser
 discursative
