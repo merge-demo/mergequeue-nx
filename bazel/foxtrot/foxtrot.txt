@@ -8396,7 +8396,7 @@ forcipes
 framboise
 familist
 fornications 1
-fightings
+fightings 1
 followed
 fikh
 filiate
