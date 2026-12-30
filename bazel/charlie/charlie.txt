@@ -9554,7 +9554,7 @@ computational
 chapatty
 checkstring
 cuissen
-checksum
+checksum 1
 construct
 checksumming
 castro
