@@ -4150,7 +4150,7 @@ fusilading
 foramina 1
 fulk
 felonry
-flexed
+flexed 1
 fatling
 fenchyl
 feezed
