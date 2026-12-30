@@ -16394,7 +16394,7 @@ accroached
 audibly 1
 antlid
 antre
-antling
+antling 1
 airdates
 antlophobia
 antocular
