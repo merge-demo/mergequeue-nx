@@ -4479,7 +4479,7 @@ deradelphus
 deerstalker
 demibob 1
 dendrological
-demibuckram
+demibuckram 1
 dysprosium
 decadentism
 demicanon
