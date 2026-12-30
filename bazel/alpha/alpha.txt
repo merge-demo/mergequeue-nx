@@ -11028,7 +11028,7 @@ amorphia
 aerobion
 agomphious
 adelphophagy
-amorphism
+amorphism 1
 amorphophallus
 armorician
 antisocially
