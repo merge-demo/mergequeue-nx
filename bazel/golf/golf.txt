@@ -3171,7 +3171,7 @@ ghostship
 gutturalizing
 gramoches
 geoscopic
-geosphere 1
+geosphere 2
 gapless
 guerilla 1
 geochronologist
