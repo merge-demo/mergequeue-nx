@@ -9814,7 +9814,7 @@ gue 1
 globulinuria
 glossemes
 glares
-gnathostoma 1
+gnathostoma 2
 guahiban
 groundbreaker
 gutsily
