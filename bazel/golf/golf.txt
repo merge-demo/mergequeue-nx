@@ -4547,7 +4547,7 @@ gmelinite
 gingering
 gyrate
 garigue 1
-gyrated
+gyrated 1
 gosain 1
 grandfatherish
 germinable
