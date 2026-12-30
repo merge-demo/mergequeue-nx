@@ -268,7 +268,7 @@ caches
 cachespell 1
 coreductase
 cagayans
-cacheting
+cacheting 1
 calicate
 complaisance
 chinin
