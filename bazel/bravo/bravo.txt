@@ -5805,7 +5805,7 @@ butlerism
 bandstop
 bellyached
 bismethyl
-bellyacher
+bellyacher 1
 bellyaches 1
 becriming
 blinking
