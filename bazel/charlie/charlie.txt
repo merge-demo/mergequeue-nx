@@ -1148,7 +1148,7 @@ cataphatic
 claiborne
 caryopsides
 calcivorous
-chapmanship
+chapmanship 1
 countermark
 calcography
 culturology
