@@ -3697,7 +3697,7 @@ carapaces
 carapacho
 chapfallenly 1
 contumacity
-cognates
+cognates 1
 carapacic
 carapax
 climacterial
