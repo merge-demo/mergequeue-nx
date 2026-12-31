@@ -5483,7 +5483,7 @@ galet
 gemellus
 guipure
 groundskeep
-glisk 1
+glisk 2
 gapperi
 gastruran
 grangerising
