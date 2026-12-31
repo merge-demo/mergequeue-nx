@@ -22413,7 +22413,7 @@ alkylates
 archcorrupter 1
 acaulous
 acetabular
-astrologically
+astrologically 1
 antidetonant
 astrologist
 anagrammatise
