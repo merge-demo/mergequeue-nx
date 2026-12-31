@@ -25910,7 +25910,7 @@ cancrivorous
 corteges
 capitalization
 congas
-coeternally
+coeternally 1
 cortexes
 cortication
 cortices 1
