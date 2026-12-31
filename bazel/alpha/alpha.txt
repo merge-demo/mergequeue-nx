@@ -406,7 +406,7 @@ abient
 abusedly
 anglophily
 alipeds
-addictives
+addictives 1
 audivision
 anematosis
 aerators
