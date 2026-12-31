@@ -6232,7 +6232,7 @@ fermentitious
 foundationary
 ferrimagnetic
 fractionating 3
-fluffiness
+fluffiness 1
 flexography
 flugel
 frettingly
