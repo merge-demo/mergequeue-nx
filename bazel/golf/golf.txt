@@ -5982,7 +5982,7 @@ grossulariaceous
 gluemaker
 glutinative 1
 gigantomachy
-granuloadipose
+granuloadipose 1
 giftedness
 gaur
 glutose
