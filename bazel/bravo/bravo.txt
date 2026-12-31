@@ -9203,7 +9203,7 @@ beggared 1
 bogo
 backhauling
 bourbonesque
-bipedality
+bipedality 1
 bipeds
 bipeltate
 bipennate
