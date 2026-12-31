@@ -7950,7 +7950,7 @@ dashers
 dextrad
 dextral 1
 directed
-dextran
+dextran 1
 dextranase
 doublelunged
 disallowable
