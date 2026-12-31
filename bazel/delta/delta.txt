@@ -14803,7 +14803,7 @@ docks 1
 demonologist
 docmac
 docoglossan
-disulphoxid
+disulphoxid 1
 detests
 docoglossate
 diswarren
