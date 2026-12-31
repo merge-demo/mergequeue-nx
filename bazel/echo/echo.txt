@@ -11098,7 +11098,7 @@ enlisted
 electrocapillary 1
 evangelisation
 energized
-evans
+evans 1
 expiate
 eusthenopteron
 electros
