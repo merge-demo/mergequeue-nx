@@ -10904,7 +10904,7 @@ deployed
 disable
 deputationize
 delusions
-denazify 2
+denazify 3
 disabled
 doorplates
 defrayer
