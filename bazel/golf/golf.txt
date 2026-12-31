@@ -3344,7 +3344,7 @@ gaging
 gildhalls 1
 gonydial
 gahnite
-globed 2
+globed 3
 gasogen
 groovelike
 garrulinae
