@@ -4074,7 +4074,7 @@ beanery 1
 bolewort
 beanfield
 bardling
-brontosaurs
+brontosaurs 1
 bronchomucormycosis
 beriberic
 beaniest
