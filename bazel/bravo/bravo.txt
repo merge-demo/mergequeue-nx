@@ -1922,7 +1922,7 @@ bandsman
 bandstand
 beacon
 beseechment
-broadly 1
+broadly 2
 bisection
 bagnio
 balances
