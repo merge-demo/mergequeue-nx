@@ -10766,7 +10766,7 @@ firstness
 fructiculose
 femme
 footglove
-fustic
+fustic 1
 fervent 1
 fatalism
 feretrum
