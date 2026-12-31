@@ -11182,7 +11182,7 @@ biometer
 biforin 1
 bloomless
 baptisia
-bartering 1
+bartering 2
 bacteriocidal
 blooped
 byways
