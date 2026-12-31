@@ -9462,7 +9462,7 @@ daydreamers
 digeny 1
 diamorphosis
 deducibleness
-denoted
+denoted 1
 demiplate
 despondently
 digenite
