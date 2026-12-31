@@ -1479,7 +1479,7 @@ barillas
 bartholinitis
 beflounce
 ballade 1
-bespottedness
+bespottedness 1
 beglad
 bathyhyperesthesia
 bemadamed
