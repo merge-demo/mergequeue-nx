@@ -14152,7 +14152,7 @@ consciencelessness
 crisscrossing
 coxalgies
 concentricity
-catatonia
+catatonia 1
 circulators
 circulus
 cavaedium
