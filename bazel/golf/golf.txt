@@ -2830,7 +2830,7 @@ graininess
 gypseian 1
 geraniales
 gentlemouthed
-galactorrhea
+galactorrhea 1
 glace
 gentler
 guenon
