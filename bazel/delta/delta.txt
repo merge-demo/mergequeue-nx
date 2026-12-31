@@ -7793,7 +7793,7 @@ depeople
 devolatilizing
 deem 1
 devolutionist
-darbyism
+darbyism 1
 dibenzyl
 devolved
 decaspermal
