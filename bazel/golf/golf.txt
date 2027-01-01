@@ -9810,7 +9810,7 @@ guacacoa
 grimacer 1
 gorce
 grantor
-gue 1
+gue 2
 globulinuria
 glossemes
 glares
