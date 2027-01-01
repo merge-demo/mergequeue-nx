@@ -1140,7 +1140,7 @@ chromatosphere
 calcite
 carollers
 cuppers 1
-cloddiness
+cloddiness 1
 calcitic
 calcitrant
 calcitrate
