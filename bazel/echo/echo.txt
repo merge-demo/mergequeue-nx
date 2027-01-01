@@ -4262,7 +4262,7 @@ escambio
 emulousness
 eaux
 eumeristic
-expolish
+expolish 1
 expendible
 expressways 1
 equidiagonal 1
