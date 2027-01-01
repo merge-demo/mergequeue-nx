@@ -11125,7 +11125,7 @@ deaminated
 discographic 1
 disassent
 darin
-disassimilative
+disassimilative 1
 disinherits
 disassociate
 disassociates
