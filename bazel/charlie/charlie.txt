@@ -31065,7 +31065,7 @@ cleanlier
 cumulatist 1
 choughs
 cumulative
-chervonets
+chervonets 1
 cumulativeness
 countersunk
 cumulene
