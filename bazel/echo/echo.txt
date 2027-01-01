@@ -3490,7 +3490,7 @@ envies
 evelight
 emblazoned
 emblazoner 1
-emblazonments
+emblazonments 1
 elastic 1
 etherialising
 escandalize
