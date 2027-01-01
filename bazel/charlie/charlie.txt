@@ -20568,7 +20568,7 @@ cherishable
 compensator
 compensatory
 cotillions 1
-compensators
+compensators 1
 compenser
 countree
 compere
