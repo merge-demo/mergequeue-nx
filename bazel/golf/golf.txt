@@ -10652,7 +10652,7 @@ generableness
 gliding
 gonagra 1
 generalizeable
-gurgitation
+gurgitation 1
 gasolines
 gametogony 1
 gladius 1
