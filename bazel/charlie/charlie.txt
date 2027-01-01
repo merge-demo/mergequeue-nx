@@ -15808,7 +15808,7 @@ chauffeur
 clearinghouses
 clearings
 clearish
-condescendence
+condescendence 1
 clears 1
 cerealian
 cribrosity 1
