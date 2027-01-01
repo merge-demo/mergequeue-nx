@@ -2840,7 +2840,7 @@ cremor
 cadesse
 canonicals
 condiddled 1
-countercharge
+countercharge 1
 canonisation
 contermine
 cadaverine
