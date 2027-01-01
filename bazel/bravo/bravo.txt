@@ -12587,7 +12587,7 @@ balance
 bonnnes
 bonnocks 1
 bonnwis
-bionomist 1
+bionomist 2
 bonorum
 bisector
 bagatelle
