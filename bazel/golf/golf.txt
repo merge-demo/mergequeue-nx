@@ -1433,7 +1433,7 @@ gargle
 gynoeciumcia 1
 gelatinising
 gorcock
-genitourinary
+genitourinary 1
 gats
 garsil
 gymnasiums
