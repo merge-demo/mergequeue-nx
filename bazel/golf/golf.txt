@@ -151,7 +151,7 @@ gasthauser
 ghettoized
 glunimie
 galactosyl
-galvanosurgery
+galvanosurgery 1
 gybe 1
 glacialize 1
 graphorrhea 1
