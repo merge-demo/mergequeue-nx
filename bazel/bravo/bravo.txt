@@ -5074,7 +5074,7 @@ broiderer 1
 befile
 bebathe
 befilmed
-befilth
+befilth 1
 bathoses
 befire
 befist 1
