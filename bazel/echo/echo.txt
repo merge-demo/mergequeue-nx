@@ -12368,7 +12368,7 @@ eurasian
 exfoliative
 ebbman
 erodibility 1
-exhalents
+exhalents 1
 etude
 entermise
 exhales
