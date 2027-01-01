@@ -8214,7 +8214,7 @@ diadema
 depart
 diaderm
 diadic
-disabusing
+disabusing 1
 demurrer 1
 decouples
 dyadics
