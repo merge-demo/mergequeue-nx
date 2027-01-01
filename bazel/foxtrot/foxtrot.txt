@@ -6228,7 +6228,7 @@ floccules
 focusable
 fascinative 2
 formwork
-fermentitious
+fermentitious 1
 foundationary
 ferrimagnetic
 fractionating 3
