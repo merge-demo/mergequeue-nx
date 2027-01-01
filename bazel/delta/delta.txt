@@ -10571,7 +10571,7 @@ dashiki
 denote
 dislikes
 disequilibrium
-disslander
+disslander 1
 duteously
 discoblastula
 deafens
