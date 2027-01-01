@@ -2029,7 +2029,7 @@ groof 1
 gainsayers
 glacon
 gonna
-giggly
+giggly 1
 gel
 gelatiniform
 gases
