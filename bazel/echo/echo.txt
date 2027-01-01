@@ -13081,7 +13081,7 @@ echites
 expending
 eleuin
 ejectable
-expenditrix 1
+expenditrix 2
 ecclesiophobia
 enfonced
 euclid
