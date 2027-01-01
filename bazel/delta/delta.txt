@@ -6541,7 +6541,7 @@ deraign
 describability
 dobra 1
 dulciloquy
-degradedness 1
+degradedness 2
 dichlorhydrin
 described
 dolous
