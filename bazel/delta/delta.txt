@@ -10402,7 +10402,7 @@ dioxid
 disfavors 1
 devoured
 dioxides
-dioxids
+dioxids 1
 donald
 dd
 dotards
