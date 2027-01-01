@@ -3629,7 +3629,7 @@ distentions
 degerming
 degerms
 discerptive 1
-douzeper
+douzeper 1
 disked
 deontological
 degging
