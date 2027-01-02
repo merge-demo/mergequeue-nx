@@ -2004,7 +2004,7 @@ acetophenone
 amphodiplopia
 autecy
 anticipatory 1
-arterial
+arterial 1
 acetosoluble 1
 acetostearin
 acetothienone
