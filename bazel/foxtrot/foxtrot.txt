@@ -2881,7 +2881,7 @@ flatfish
 forewing
 foxship
 frisettes 1
-fantasize
+fantasize 1
 fogies
 formicarium 1
 frabjously
