@@ -1759,7 +1759,7 @@ gutte
 greaseproof 1
 gastrophile
 garroo
-gorgonacea
+gorgonacea 1
 gastrophilism
 gorgeously
 gyrofrequencies
