@@ -8454,7 +8454,7 @@ alkalise
 alkalised
 affrayed
 alkaliser
-adjoint
+adjoint 1
 angustate
 abdomens
 adaptable
