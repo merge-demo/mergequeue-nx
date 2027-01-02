@@ -5004,7 +5004,7 @@ addressful
 aminophenol 1
 aerophagia
 arecaidine
-alphonsism
+alphonsism 1
 aerophane
 appease 1
 assumptions
