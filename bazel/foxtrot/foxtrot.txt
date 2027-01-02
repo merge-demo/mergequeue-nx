@@ -4976,7 +4976,7 @@ flaminical
 fomenters 2
 flowcharting
 fintadores
-frenulum
+frenulum 1
 flyway
 feebleheartedly
 flammule 1
