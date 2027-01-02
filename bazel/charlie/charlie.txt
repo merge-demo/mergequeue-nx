@@ -27322,7 +27322,7 @@ circumciser
 coupstick
 coupure
 courage
-courageous
+courageous 1
 courager
 cherubs
 curacy
