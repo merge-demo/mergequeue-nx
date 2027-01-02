@@ -5984,7 +5984,7 @@ glutinative 1
 gigantomachy
 granuloadipose
 giftedness
-gaur
+gaur 1
 glutose
 gainspeaking
 gluttonish
