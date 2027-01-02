@@ -2387,7 +2387,7 @@ egoistic
 exergonic 1
 eurytomidae
 electrocutional
-enfleurage
+enfleurage 1
 excathedral
 ectromelia
 exanguin
