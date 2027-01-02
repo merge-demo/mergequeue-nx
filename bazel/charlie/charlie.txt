@@ -27535,7 +27535,7 @@ covent
 coventrate
 coventry
 coroplast
-creaturehood
+creaturehood 1
 cover
 containable
 coverable
