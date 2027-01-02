@@ -7019,7 +7019,7 @@ gladdener 1
 gasthauses
 goondie
 goons
-gamostely 1
+gamostely 2
 gavel
 gummer 1
 goofily
