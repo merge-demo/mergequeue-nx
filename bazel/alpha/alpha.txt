@@ -1088,7 +1088,7 @@ alkalescence
 antilynching
 accommodateness
 agra 1
-abusefully
+abusefully 1
 abusefulness
 arabinose
 antiegoism
