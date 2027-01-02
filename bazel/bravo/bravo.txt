@@ -16818,7 +16818,7 @@ banging
 brachycephaly
 buffa
 brumbee 1
-bacterioid
+bacterioid 1
 bicolligate
 buffable
 buffalo
