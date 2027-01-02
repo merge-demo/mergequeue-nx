@@ -2882,7 +2882,7 @@ galvvanoscopy
 gummosity
 gibbing 1
 genuflex
-glyptal
+glyptal 1
 gemsbucks
 golkakra
 gynaeceum
