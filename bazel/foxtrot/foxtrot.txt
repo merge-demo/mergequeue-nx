@@ -793,7 +793,7 @@ froster 1
 forensicality
 flipe
 flea
-floosy
+floosy 1
 fustanelle
 fantasticalness
 forcible
