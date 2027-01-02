@@ -1502,7 +1502,7 @@ batrachophagous
 balladize
 bedaubed 1
 balladizing
-biophore
+biophore 1
 brutalization
 bichromated
 bezel
