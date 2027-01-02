@@ -149,7 +149,7 @@ empight
 expurgations 1
 etymons
 examining
-enchylema
+enchylema 1
 enzygotic
 earthkin
 emargination
