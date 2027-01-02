@@ -3444,7 +3444,7 @@ glamourize
 greyware
 gesturist
 geothermic
-girdingly 1
+girdingly 2
 guimpes
 goutily 1
 glaucosis
