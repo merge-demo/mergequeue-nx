@@ -8852,7 +8852,7 @@ acanthocephalan
 astound 1
 albahaca
 assumable
-amethodical
+amethodical 1
 allanturic
 actinal
 antevocalic
